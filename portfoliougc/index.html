@@ -1,0 +1,1929 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caroline Martí | Portfólio UGC</title>
+<meta name="description" content="Caroline Martí, UGC creator em Jundiaí (SP). Roteiro, gravação e edição de vídeos e fotos para orgânico e anúncios: beleza, casa, pet e bem-estar.">
+<meta name="theme-color" content="#FBF7F0">
+<link rel="icon" type="image/png" sizes="96x96" href="imagens/favicon.png">
+<link rel="apple-touch-icon" href="imagens/icone-celular.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,700&family=DM+Serif+Display&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   IDENTIDADE (Manual de marca Caroline Martí, versão 1)
+   Creme domina (~70%), tinta organiza (~15%), manteiga dá calor (~10%),
+   telha só como ponto de destaque (até 5%).
+   ============================================================ */
+:root{
+  --creme:#FBF7F0;
+  --creme-xadrez:#F7F1E7;
+  --areia:#F1E8DA;
+  --linha:#E6DCCB;
+  --manteiga:#F5E6B8;
+  --manteiga-xadrez:#CBBE99;
+  --tinta:#23201C;
+  --tinta-media:#4A423A;
+  --tinta-suave:#5E554C;
+  --telha:#B0401D;
+
+  --titulo:"Instrument Serif", Georgia, serif;   /* só um peso: nunca bold */
+  --texto:"Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --peso:"DM Serif Display", Georgia, serif;      /* só para preço e destaque forte */
+
+  --raio:24px;
+  --largura:1180px;
+
+  /* xadrez apagadinho: suave (casas de 18px) e detalhe (casas de 8px) */
+  --xadrez-suave:repeating-conic-gradient(var(--creme-xadrez) 0 25%, var(--creme) 0 50%) 0 0/36px 36px;
+  --xadrez-detalhe:repeating-conic-gradient(var(--manteiga-xadrez) 0 25%, var(--manteiga) 0 50%) 0 0/16px 16px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--creme);color:var(--tinta);font-family:var(--texto);font-weight:400;font-size:1.0625rem;line-height:1.6;overflow-x:hidden}
+@supports (overflow:clip){body{overflow-x:clip}}
+img{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;line-height:1.05;margin:0;letter-spacing:-.005em}
+h1 em,h2 em,h3 em{font-style:italic}
+p{margin:0 0 1em}
+.container{width:100%;max-width:var(--largura);margin:0 auto;padding:0 24px}
+section{position:relative}
+.secao{padding:clamp(56px,7vw,88px) 0}
+.xadrez{background:var(--xadrez-suave)}
+.fundo-manteiga{background:var(--manteiga)}
+.fundo-tinta{background:var(--tinta);color:var(--creme)}
+.fundo-tinta h2,.fundo-tinta h3{color:var(--creme)}
+
+/* etiqueta 13 caps */
+.etiqueta{display:block;font-size:.8125rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--telha);margin-bottom:.7rem}
+h2{font-size:clamp(2.5rem,5.6vw,3.5rem)}
+h2 em,.telha{color:var(--telha)}
+/* grifo manteiga atrás de UMA palavra */
+.grifo{background:linear-gradient(transparent 58%, var(--manteiga) 58%, var(--manteiga) 94%, transparent 94%);padding:0 .08em}
+.fundo-manteiga .grifo{background:linear-gradient(transparent 58%, var(--creme) 58%, var(--creme) 94%, transparent 94%)}
+
+/* foco visível */
+:focus{outline:none}
+:focus-visible{outline:3px solid var(--telha);outline-offset:3px;border-radius:8px}
+.pular{position:absolute;left:12px;top:-60px;z-index:300;background:var(--tinta);color:var(--creme);padding:10px 16px;border-radius:999px;text-decoration:none}
+.pular:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* botões pílula: tinta = ação principal, manteiga = secundária, contorno = filtro */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45em;font-family:var(--texto);font-weight:600;font-size:.98rem;padding:13px 24px;border-radius:999px;border:1.5px solid var(--tinta);text-decoration:none;cursor:pointer;transition:transform .2s ease, background .2s, color .2s;line-height:1.2}
+.btn:hover{transform:translateY(-2px)}
+.btn-tinta{background:var(--tinta);color:var(--creme)}
+.btn-tinta:hover{background:var(--tinta-media);border-color:var(--tinta-media)}
+.btn-manteiga{background:var(--manteiga);border-color:var(--manteiga);color:var(--tinta)}
+.btn-manteiga:hover{background:#efdb9f;border-color:#efdb9f}
+.btn-contorno{background:transparent;color:var(--tinta)}
+.btn-contorno:hover{background:var(--tinta);color:var(--creme)}
+.fundo-tinta .btn-contorno{color:var(--creme);border-color:var(--creme)}
+.fundo-tinta .btn-contorno:hover{background:var(--creme);color:var(--tinta)}
+
+.pilula{display:inline-flex;align-items:center;font-size:.9rem;font-weight:600;padding:6px 14px;border-radius:999px;border:1.5px solid var(--linha);background:var(--creme);color:var(--tinta)}
+.pilula.manteiga{background:var(--manteiga);border-color:var(--manteiga)}
+
+/* sticker: a única sombra da marca */
+.sticker{background:#fff;border-radius:16px;padding:12px 16px;box-shadow:0 14px 30px -12px rgba(35,32,28,.35);transform:rotate(-4deg)}
+
+/* faixa com estrela */
+.estrela{color:var(--telha)}
+
+/* ============================================================
+   CABEÇALHO
+   ============================================================ */
+.topo{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(251,247,240,.94);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid transparent;transition:border-color .3s}
+.topo.rolou{border-color:var(--linha)}
+.topo .container{display:flex;align-items:center;justify-content:space-between;gap:20px;height:68px}
+.logo{font-family:var(--titulo);font-size:1.75rem;text-decoration:none;color:var(--tinta);white-space:nowrap;line-height:1}
+.logo em{color:var(--telha)}
+.menu ul{display:flex;gap:clamp(20px,4vw,52px);list-style:none;margin:0;padding:0}
+.menu a{white-space:nowrap;text-decoration:none;font-size:1rem;color:var(--tinta);padding:6px 0;position:relative}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--telha);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu a:hover::after{transform:scaleX(1)}
+.menu .btn-menu{display:none}
+.topo-acoes{display:flex;align-items:center;gap:12px}
+.idiomas{display:flex;border:1.5px solid var(--linha);border-radius:999px;padding:3px;background:#fff}
+.idiomas button{border:0;background:transparent;color:var(--tinta-media);font:600 .82rem/1 var(--texto);min-width:36px;height:34px;padding:0 8px;border-radius:999px;cursor:pointer;transition:background .2s,color .2s}
+.idiomas button:hover{background:var(--manteiga)}
+.idiomas button[aria-pressed="true"]{background:var(--tinta);color:var(--creme)}
+.topo .btn{padding:10px 20px;font-size:.92rem}
+.sanduiche{display:none;width:44px;height:44px;border:1.5px solid var(--linha);border-radius:999px;background:var(--creme);cursor:pointer;position:relative}
+.sanduiche span{position:absolute;left:12px;right:12px;height:2px;background:var(--tinta);border-radius:2px;transition:transform .3s,opacity .3s}
+.sanduiche span:nth-child(1){top:14px}.sanduiche span:nth-child(2){top:20.5px}.sanduiche span:nth-child(3){top:27px}
+.sanduiche[aria-expanded="true"] span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.sanduiche[aria-expanded="true"] span:nth-child(2){opacity:0}
+.sanduiche[aria-expanded="true"] span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+
+/* ============================================================
+   CAPA
+   ============================================================ */
+.capa{padding:118px 0 70px}
+.capa-grade{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,5vw,72px);align-items:center}
+.capa-texto{position:relative}
+.capa .selos{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.capa h1{font-size:clamp(2.9rem,6.6vw,5.4rem);margin-bottom:24px}
+.capa h1 em{color:var(--telha)}
+.capa .descricao{color:var(--tinta-media);max-width:52ch;font-size:1.08rem;margin-bottom:30px}
+.acoes{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.capa small{font-size:.88rem;color:var(--tinta-suave)}
+.capa-foto{position:relative;max-width:400px;width:100%;margin-left:auto}
+.arco{border-radius:999px 999px 28px 28px;overflow:hidden;border:8px solid var(--manteiga);background:var(--manteiga)}
+.arco .ph{aspect-ratio:4/5}
+.circulo-xadrez{position:absolute;top:24px;right:-18px;width:96px;height:96px;border-radius:50%;background:var(--xadrez-detalhe);border:6px solid var(--creme)}
+.capa-foto .sticker{position:absolute;left:-36px;bottom:70px;max-width:190px}
+.sticker .numero{font-family:var(--titulo);font-size:2.4rem;line-height:1;display:block}
+.sticker small{font-size:.78rem;line-height:1.3;display:block;color:var(--tinta-media)}
+.sticker b{font-weight:700}
+.capa-contato{display:flex;flex-direction:column;gap:6px;margin-top:18px;padding-left:8px}
+.capa-contato a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-size:.92rem;color:var(--tinta-media)}
+.capa-contato a:hover{color:var(--telha)}
+.capa-contato svg{width:16px;height:16px;flex:none}
+.insta-topo{position:absolute;top:-30px;right:0;display:inline-flex;align-items:center;gap:6px;font-size:.85rem;text-decoration:none;color:var(--tinta-media)}
+.insta-topo svg{width:15px;height:15px}
+
+/* placeholders de foto e vídeo */
+.ph{position:relative;overflow:hidden;display:flex;align-items:flex-end;justify-content:center;
+  background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.45),transparent 50%),linear-gradient(165deg,#efe2c8,#c9b28c 60%,#9e8665)}
+.ph img,.ph video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph-legenda{position:relative;z-index:1;font-size:.82rem;font-weight:600;background:rgba(35,32,28,.72);color:var(--creme);padding:5px 12px;border-radius:999px;margin-bottom:16px;letter-spacing:.02em}
+
+/* ============================================================
+   MARCAS
+   ============================================================ */
+.marcas{background:var(--creme);border-top:1px solid var(--linha);padding:28px 0 26px}
+.marcas .titulo-marcas{font-weight:700;font-size:1rem;margin:0 0 14px}
+.marquee{overflow:hidden;position:relative;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.trilho{display:flex;width:max-content;animation:rola 160s linear infinite}
+.trilho ul{display:flex;list-style:none;margin:0;padding:0}
+.marcas .trilho li{flex:none;width:100px;height:100px;margin:4px 8px;border-radius:50%;overflow:hidden;border:1px solid var(--linha);background:#fff;display:grid;place-items:center;text-align:center;font-weight:600;font-size:.82rem;line-height:1.15;color:var(--tinta-media)}
+.marcas .trilho img{width:100%;height:100%;object-fit:cover}
+.marcas .trilho span{padding:0 8px}
+.marquee:hover .trilho{animation-play-state:paused}
+@keyframes rola{to{transform:translateX(-50%)}}
+
+/* faixa manteiga com xadrez nas bordas */
+.faixa{background:var(--manteiga);position:relative;padding:14px 0;overflow:hidden}
+.faixa::before,.faixa::after{content:"";position:absolute;left:0;right:0;height:6px;background:var(--xadrez-detalhe);background-size:12px 12px}
+.faixa::before{top:0}.faixa::after{bottom:0}
+.faixa-lista{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;list-style:none;margin:0 auto;padding:6px 24px;max-width:var(--largura);row-gap:2px}
+.faixa-lista li{font-family:var(--titulo);font-style:italic;font-size:1.45rem;letter-spacing:.05em;white-space:nowrap;color:var(--tinta)}
+.faixa-lista li+li::before{content:"✦";font-style:normal;font-size:.85rem;margin:0 14px;vertical-align:middle}
+
+/* ============================================================
+   ABAS DE NICHO
+   ============================================================ */
+.abas{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 40px;list-style:none;padding:0}
+.abas a{display:inline-block;text-decoration:none;font-size:.88rem;font-weight:600;padding:7px 16px;border-radius:999px;border:1.5px solid var(--tinta);color:var(--tinta);background:transparent;transition:background .2s,color .2s}
+.abas a:hover{background:var(--manteiga)}
+.abas a[aria-current="true"]{background:var(--tinta);color:var(--creme)}
+
+/* ============================================================
+   DESTAQUES (cases)
+   ============================================================ */
+.destaques-cabeca{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:20px}
+.destaques-cabeca p{max-width:34ch;color:var(--tinta-media);margin:0}
+/* dois cases lado a lado: texto à esquerda, vídeo à direita */
+.carrossel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:center}
+.palco-topo{display:flex;justify-content:space-between;align-items:center;width:300px;margin:0 auto 18px}
+.palco-topo .posicao{font-weight:600;font-size:.9rem;letter-spacing:.12em}
+.palco-topo div{display:flex;gap:10px}
+.palco{position:relative;width:300px;aspect-ratio:9/16;margin:0 auto;padding:0;list-style:none;touch-action:pan-y}
+.palco li{position:absolute;inset:0;z-index:0;opacity:0;visibility:hidden;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .4s,visibility .4s}
+.palco .video{height:100%;aspect-ratio:auto;border-radius:28px}
+.palco li .video img{transition:filter .4s}
+.palco li.atual{z-index:2;opacity:1;visibility:visible}
+.palco li.antes,.palco li.depois{z-index:1;opacity:.55;visibility:visible;cursor:pointer}
+.palco li.antes{transform:translateX(-22%) rotate(-7deg) scale(.93)}
+.palco li.depois{transform:translateX(22%) rotate(7deg) scale(.93)}
+.palco li.antes img,.palco li.depois img{filter:grayscale(1)}
+.palco li.antes .play,.palco li.depois .play{display:none}
+.fichas{display:grid}
+.ficha{grid-area:1/1;align-self:center;opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .35s,transform .35s,visibility .35s}
+.ficha.atual{opacity:1;visibility:visible;transform:none}
+.ficha .onde{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tinta-media);margin:0 0 6px}
+.ficha h3{font-style:italic;font-size:3rem;color:var(--telha);margin:0 0 22px}
+.ficha .numeros{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 26px}
+.ficha .numeros div{background:var(--manteiga);border-radius:22px;padding:18px 24px;display:flex;flex-direction:column}
+.ficha .numeros dd{order:-1;margin:0;font-family:var(--titulo);font-size:3.4rem;line-height:1;white-space:nowrap}
+.ficha .numeros dt{font-size:.95rem;line-height:1.35;margin-top:6px}
+.ficha .frase{margin:0 0 12px;max-width:52ch}
+.ficha ol{margin:0 0 22px;padding:0;list-style:none;counter-reset:passo;display:grid;gap:10px}
+.ficha ol li{counter-increment:passo;display:grid;grid-template-columns:28px minmax(0,1fr)}
+.ficha ol li::before{content:counter(passo) ".";font-weight:700;color:var(--telha)}
+.ficha blockquote{margin:0 0 22px;padding:16px 20px;background:#fff;border:1.5px solid var(--linha);border-radius:20px}
+.case-link{font-weight:600;font-size:.95rem;color:inherit;text-decoration:none;border-bottom:1.5px solid currentColor;padding-bottom:2px}
+.case-link:hover{color:var(--telha)}
+
+.seta{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--tinta);background:transparent;color:var(--tinta);font-size:1.7rem;line-height:1;cursor:pointer;display:grid;place-items:center;padding:0 0 4px;transition:background .2s,color .2s}
+.seta:hover{background:var(--manteiga)}
+.seta:disabled{opacity:.3;cursor:default;background:transparent}
+/* cartão de vídeo */
+.video{display:block;position:relative;border-radius:18px;overflow:hidden;aspect-ratio:9/16;text-decoration:none;color:#fff}
+.video .ph{position:absolute;inset:0;align-items:stretch}
+.video .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(35,32,28,0) 50%,rgba(35,32,28,.7))}
+.video .formato{position:absolute;top:10px;left:10px;z-index:2;background:var(--creme);color:var(--tinta);font-size:.72rem;font-weight:600;padding:4px 10px;border-radius:999px}
+.video .play{position:absolute;top:50%;left:50%;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;background:rgba(35,32,28,.55);z-index:2;display:grid;place-items:center;transition:transform .25s}
+.video .play::before{content:"";margin-left:5px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent #fff}
+a.video:hover .play{transform:scale(1.1)}
+.video .nome{position:absolute;left:12px;right:12px;bottom:12px;z-index:2;font-weight:600;font-size:.95rem;line-height:1.25;text-shadow:0 1px 3px rgba(0,0,0,.35)}
+.video .legenda-formato{position:absolute;left:12px;bottom:40px;z-index:2;font-size:.7rem;font-weight:600;opacity:.85;letter-spacing:.06em;text-transform:uppercase}
+.g1{background:radial-gradient(circle at 30% 20%,rgba(255,255,255,.35),transparent 50%),linear-gradient(165deg,#e8d9bf,#b89c78 60%,#7d6650)!important}
+.g2{background:radial-gradient(circle at 70% 25%,rgba(255,255,255,.3),transparent 50%),linear-gradient(165deg,#d9c8ae,#97826a 60%,#5e5244)!important}
+.g3{background:radial-gradient(circle at 30% 30%,rgba(255,255,255,.4),transparent 50%),linear-gradient(165deg,#f3e3b6,#cdb178 60%,#9a8250)!important}
+.g4{background:radial-gradient(circle at 60% 20%,rgba(255,255,255,.3),transparent 50%),linear-gradient(165deg,#e8d3c3,#b98f78 60%,#7a5a4a)!important}
+.g5{background:radial-gradient(circle at 40% 20%,rgba(255,255,255,.3),transparent 50%),linear-gradient(165deg,#d6d0bd,#9c9480 60%,#625c4e)!important}
+
+/* linha dos botões de nicho, com as setas à direita quando há mais vídeos do que cabem na tela */
+.linha-nicho{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:22px 0 40px}
+.linha-nicho .abas{margin:0}
+.rolagem{display:flex;flex:none;gap:10px}
+.rolagem[hidden]{display:none}
+.rolagem .seta{width:42px;height:42px;font-size:1.5rem}
+
+/* título do nicho com a quantidade de vídeos ao lado */
+.conta{font-family:var(--titulo);font-size:1.7rem;color:var(--tinta-suave);margin-left:.45em;letter-spacing:.02em}
+
+
+/* botão flutuante e janelinha da tabela */
+.botao-tabela{position:fixed;right:24px;bottom:24px;z-index:90;display:flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:2px solid var(--creme);background:var(--tinta);color:var(--creme);font:600 1rem var(--texto);cursor:pointer;transition:background .2s,color .2s,opacity .25s,visibility .25s}
+.botao-tabela svg{color:var(--manteiga)}
+.botao-tabela:hover{background:var(--manteiga);color:var(--tinta)}
+.botao-tabela:hover svg{color:var(--telha)}
+.janela{border:0;padding:0;margin:auto;width:min(92vw,460px);max-height:92dvh;overflow:auto;border-radius:28px;background:var(--creme);color:var(--tinta)}
+.janela::backdrop{background:rgba(35,32,28,.6)}
+.janela::before{content:"";display:block;height:24px;background:repeating-conic-gradient(var(--manteiga-xadrez) 0 25%, var(--manteiga) 0 50%) 0 0/24px 24px}
+.janela-corpo{padding:24px 28px 28px;position:relative}
+.janela h2{font-size:2.1rem;margin:0 56px 10px 0}
+.janela p{margin:0 0 18px;color:var(--tinta-media)}
+.janela .erro{color:var(--telha);margin-bottom:8px}
+.janela .btn{width:100%}
+.janela-fechar{position:absolute;top:18px;right:18px;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--linha);background:#fff;color:var(--tinta);font-size:1.5rem;line-height:1;cursor:pointer}
+
+/* player: o vídeo abre por cima da página */
+.player{border:0;padding:0;background:transparent;color:var(--creme);max-width:none;max-height:none;margin:auto;width:min(92vw,calc((100dvh - 130px)*9/16),440px)}
+.player::backdrop{background:rgba(35,32,28,.86)}
+.player-topo{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px;font-weight:600}
+.player-fechar{width:44px;height:44px;flex:none;border-radius:50%;border:1.5px solid rgba(251,247,240,.5);background:transparent;color:var(--creme);font-size:1.5rem;line-height:1;cursor:pointer}
+.player-tela{aspect-ratio:9/16;border-radius:24px;overflow:hidden;background:var(--tinta)}
+.player-tela iframe,.player-tela video{width:100%;height:100%;border:0;display:block;background:var(--tinta)}
+.player-tela{position:relative}
+.player-tela>img{width:100%;height:100%;object-fit:cover;opacity:.35}
+.player-aviso{position:absolute;inset:0;display:grid;place-content:center;text-align:center;padding:28px;margin:0;font-family:var(--titulo);font-size:1.5rem;line-height:1.2}
+
+/* fileira de vídeos: mesmo tamanho e alinhamento em todos os nichos, sem barra aparente */
+.videos{display:flex;gap:14px;list-style:none;margin:0;padding:0;min-width:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.videos li{flex:0 0 215px;scroll-snap-align:start}
+.videos::-webkit-scrollbar{display:none}
+
+/* ============================================================
+   NICHOS
+   ============================================================ */
+.nicho-titulo{font-size:clamp(2.5rem,5.6vw,3.5rem)}
+/* texto ou case à esquerda, sempre com a mesma altura dos vídeos à direita (215px em 9:16) */
+.lado{display:grid;grid-template-columns:300px minmax(0,1fr);grid-template-rows:calc(215px*16/9);gap:32px;align-items:stretch}
+.lado > *{min-height:0}
+.case-destaque{background:var(--tinta);color:var(--creme);border-radius:28px;padding:20px;display:flex;flex-direction:column;text-decoration:none}
+.case-destaque .video{margin-bottom:16px;aspect-ratio:auto;flex:1 1 0;min-height:0}
+.case-destaque .video img{object-position:50% 32%}
+.case-destaque .tag{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--manteiga);display:block;margin-bottom:4px}
+.case-destaque strong{font-family:var(--titulo);font-weight:400;font-size:1.55rem;line-height:1.1;display:block;margin-bottom:4px}
+.case-destaque small{opacity:.8}
+
+.nicho-casa .intro{display:flex;flex-direction:column;justify-content:space-between}
+.nicho-casa .intro > p{margin:0;text-box:trim-both cap alphabetic}
+.nicho-casa .intro p{color:var(--tinta-media);font-size:1.02rem}
+.lista-num{list-style:none;margin:0;padding:0;border-top:1px solid var(--linha)}
+.lista-num li{display:flex;gap:14px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--linha);font-weight:600;font-size:1.02rem}
+.lista-num span{font-family:var(--titulo);font-weight:400;font-size:1.5rem;color:var(--telha);line-height:1;min-width:28px}
+.nicho-casa .intro .ja-gravei{font-size:.95rem;color:var(--tinta-suave);margin:0}
+
+.nicho-pet::before{content:"";position:absolute;left:0;right:0;top:0;height:24px;background:repeating-conic-gradient(var(--manteiga-xadrez) 0 25%, var(--manteiga) 0 50%) 0 0/24px 24px}
+/* no pet a lateral fica à direita, para intercalar */
+.nicho-pet .lado{grid-template-columns:minmax(0,1fr) 300px}
+.nicho-pet .estrela-pet{order:2}
+.estrela-pet{text-align:center;display:flex;flex-direction:column;justify-content:space-between}
+.foto-circulo{width:240px;height:240px;margin:0 auto;border-radius:50%;padding:12px;background:var(--xadrez-detalhe)}
+.foto-circulo .ph{width:100%;height:100%;border-radius:50%}
+.estrela-pet p{font-family:var(--titulo);font-size:1.5rem;line-height:1.18;margin-bottom:10px}
+.estrela-pet small{display:block;font-size:.88rem;line-height:1.55;color:var(--tinta-suave);text-box:trim-end cap alphabetic}
+.estrela-pet small span{display:block}
+
+.citacao{font-family:var(--titulo);font-size:clamp(1.7rem,3vw,2.2rem);line-height:1.15;margin:0 0 24px;position:relative;padding-top:30px}
+.citacao::before{content:"\201C";position:absolute;top:-14px;left:-4px;font-size:4.5rem;color:var(--telha);line-height:1}
+.formatos{background:var(--manteiga);border-radius:20px;padding:16px 20px;font-size:.98rem}
+.formatos b{display:block;font-weight:700;margin-bottom:2px}
+/* saúde & bem-estar: card escuro da citação */
+.card-citacao{background:var(--tinta);color:var(--creme);border-radius:28px;padding:30px 26px 26px;display:flex;flex-direction:column;justify-content:space-between}
+.card-citacao .citacao{color:var(--creme);font-size:1.6rem}
+.card-citacao .citacao em{font-style:italic}
+.card-citacao .formatos{background:transparent;border:1.5px solid rgba(251,247,240,.22);color:var(--creme)}
+.card-citacao .formatos b{color:var(--manteiga)}
+
+/* fotos */
+.fotos-grade{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.fotos-grade .ph{aspect-ratio:4/5;border-radius:20px}
+.fotos-grade li:nth-child(even) .ph{border-radius:999px 999px 20px 20px}
+
+/* ============================================================
+   SOBRE MIM
+   ============================================================ */
+.sobre-grade{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,80px);align-items:center}
+.sobre-foto .ph{aspect-ratio:4/5;border-radius:28px}
+.sobre-cartao{padding:0}
+.sobre-cartao h2{font-size:clamp(2.2rem,4.6vw,3.2rem);margin-bottom:20px}
+.sobre-cartao p{color:var(--tinta-media);font-size:1.06rem}
+.diferenciais{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;list-style:none;margin:26px 0 0;padding:0}
+.diferenciais li{border:1.5px solid var(--linha);border-radius:18px;padding:14px 16px;font-size:.95rem;line-height:1.35;color:var(--tinta-media)}
+.diferenciais b{display:block;color:var(--tinta);font-weight:700;margin-bottom:2px}
+
+/* ============================================================
+   MÍDIA KIT
+   ============================================================ */
+.metricas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;list-style:none;margin:0 0 28px;padding:0}
+.metrica{border:1.5px solid var(--linha);border-radius:24px;padding:26px 22px;background:var(--creme)}
+.metrica .valor{font-family:var(--titulo);font-size:clamp(2.8rem,5vw,3.8rem);line-height:1;display:block;font-variant-numeric:tabular-nums}
+.metrica .rotulo{display:block;margin-top:6px;color:var(--tinta-suave);font-size:.98rem}
+.metrica:first-child{background:var(--manteiga);border-color:var(--manteiga)}
+.redes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;list-style:none;margin:0;padding:0}
+.rede{border-radius:28px;padding:28px;background:var(--areia)}
+.rede-topo{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;margin-bottom:18px}
+.rede-topo h3{font-size:2.1rem}
+.rede-topo a{font-weight:600;font-size:.95rem;text-decoration:none;border-bottom:1.5px solid currentColor}
+.rede-topo a:hover{color:var(--telha)}
+.rede dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 20px;margin:0}
+.rede dl div{display:flex;flex-direction:column-reverse;justify-content:flex-end;border-top:1px solid rgba(35,32,28,.16);padding-top:12px}
+.rede dt{font-size:.92rem;line-height:1.3;color:var(--tinta-suave)}
+.rede dd{margin:0 0 4px;font-family:var(--titulo);font-size:2.3rem;line-height:1}
+.rede small{display:block;margin-top:20px;font-size:.85rem;color:var(--tinta-suave)}
+
+/* ============================================================
+   DEPOIMENTOS (fundo tinta)
+   ============================================================ */
+/* cards iguais em uma fileira só, com setas ao lado do título */
+.depo-cabeca{align-items:flex-end;margin:0 0 18px}
+.depo-cabeca h2{margin:0}
+#depoimentos .seta{border-color:var(--creme);color:var(--creme)}
+#depoimentos .seta:not(:disabled):hover{background:var(--manteiga);border-color:var(--manteiga);color:var(--tinta)}
+.depoimentos{display:flex;gap:18px;list-style:none;margin:0;padding:44px 0 0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}
+.depoimentos::-webkit-scrollbar{display:none}
+.depoimentos li{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;position:relative;background:var(--creme);color:var(--tinta);border-radius:28px;padding:64px 26px 24px;text-align:center;display:flex;flex-direction:column}
+.depoimentos .marca{position:absolute;top:-44px;left:50%;width:88px;height:88px;margin-left:-44px;border-radius:50%;overflow:hidden;background:#fff;border:5px solid var(--tinta)}
+.depoimentos .marca img{width:100%;height:100%;display:block;object-fit:cover}
+.depoimentos .marca.aspas{background:var(--manteiga);text-align:center;font-family:var(--titulo);font-size:4.4rem;line-height:1.5;color:var(--telha)}
+.depoimentos blockquote{margin:auto 0;font-family:var(--titulo);font-size:1.4rem;line-height:1.25}
+.depoimentos .origem{margin:20px 0 0;padding-top:14px;border-top:1px solid var(--linha);font-size:.85rem;color:var(--tinta-suave)}
+.depoimentos .estrelas{display:block;color:var(--tinta);letter-spacing:.2em;font-size:1rem}
+
+/* ============================================================
+   PACOTES
+   ============================================================ */
+.black{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:var(--tinta);color:var(--creme);border-radius:24px;padding:20px 26px;margin:0 0 30px auto;max-width:560px}
+.black .etiqueta{color:var(--manteiga);margin-bottom:2px;font-size:.72rem}
+.black strong{font-family:var(--peso);font-weight:400;font-size:1.7rem;line-height:1.1;display:block}
+.black small{font-size:.8rem;opacity:.85}
+.servicos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;list-style:none;margin:0;padding:0}
+.servico{background:#fff;border:1.5px solid var(--linha);border-radius:28px;padding:28px 24px 24px;display:flex;flex-direction:column}
+.servico svg{color:var(--telha);margin-bottom:20px}
+.servico h3{font-size:1.7rem;line-height:1.1;margin:0 0 10px}
+.servico p{font-size:.98rem;line-height:1.5;color:var(--tinta-media);margin:0 0 16px}
+.servico ul{list-style:disc;margin:auto 0 22px;padding-left:18px;font-size:.95rem;line-height:1.8}
+.servico li::marker{color:var(--telha)}
+.servico .btn{width:100%}
+.servico.escuro{background:var(--tinta);border-color:var(--tinta);color:var(--creme)}
+.servico.escuro svg,.servico.escuro li::marker{color:var(--manteiga)}
+.servico.escuro p{color:rgba(251,247,240,.8)}
+.planos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;margin:0 0 56px;padding:0;align-items:stretch}
+.plano{border:1.5px solid var(--linha);border-radius:28px;padding:30px 26px;background:#fff;position:relative;display:flex;flex-direction:column}
+.plano.destaque{background:var(--tinta);color:var(--creme);border-color:var(--tinta)}
+.plano .nome-plano{font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--telha)}
+.plano.destaque .nome-plano{color:var(--manteiga)}
+.plano .para{font-family:var(--titulo);font-size:1.7rem;line-height:1.15;margin:8px 0 18px}
+.plano ul{margin:0 0 24px;padding-left:18px;font-size:.98rem;line-height:1.8;flex:1}
+.plano .btn{width:100%}
+.plano.destaque .btn{background:var(--manteiga);border-color:var(--manteiga);color:var(--tinta)}
+.mais-pedido{position:absolute;top:18px;right:18px;background:var(--manteiga);color:var(--tinta);font-size:.75rem;font-weight:700;padding:4px 10px;border-radius:999px}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;list-style:none;margin:0 0 56px;padding:0;counter-reset:passo}
+.passo{border-top:1.5px solid var(--tinta);padding-top:16px}
+.passo span{font-family:var(--titulo);font-size:2.2rem;color:var(--telha);line-height:1;display:block}
+.passo h3{font-family:var(--texto);font-weight:700;font-size:1.15rem;margin:6px 0}
+.passo p{color:var(--tinta-media);margin:0;font-size:.98rem}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.avulsos{background:var(--areia);border-radius:24px;padding:24px 26px}
+.avulsos h3{font-family:var(--texto);font-weight:700;font-size:1.1rem;margin-bottom:10px}
+.avulsos ul{list-style:none;margin:0;padding:0;font-size:.98rem}
+.avulsos li{padding:10px 0;border-bottom:1px solid var(--linha)}
+.avulsos li:last-child{border-bottom:none}
+.sob-medida{border-radius:24px;padding:10px;background:var(--xadrez-detalhe)}
+.sob-medida div{background:var(--creme);border-radius:18px;padding:22px 24px;height:100%}
+.sob-medida h3{font-family:var(--texto);font-weight:700;font-size:1.1rem;margin-bottom:8px}
+.sob-medida p{color:var(--tinta-media)}
+.frete{margin-top:22px;font-size:.92rem;color:var(--tinta-suave)}
+
+/* ============================================================
+   CONTATO
+   ============================================================ */
+.contato-cartao{background:var(--creme);border:1.5px solid var(--linha);border-radius:32px;padding:clamp(26px,5vw,56px);display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,5vw,64px)}
+.contato-cartao .intro p{color:var(--tinta-media);font-size:1.08rem}
+.canais{display:flex;flex-direction:column;gap:10px;margin-top:22px}
+.canal{display:flex;align-items:center;gap:12px;padding:12px 16px;border:1.5px solid var(--linha);border-radius:18px;text-decoration:none;background:#fff;transition:border-color .2s, transform .2s}
+.canal:hover{border-color:var(--tinta);transform:translateX(4px)}
+.canal .icone{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;flex:none;background:var(--manteiga)}
+.canal .icone svg{width:19px;height:19px}
+.canal strong{display:block;font-weight:600;line-height:1.2}
+.canal small{color:var(--tinta-suave);font-size:.88rem;word-break:break-all}
+.campo{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.campo label{font-weight:600;font-size:.92rem}
+.campo input,.campo textarea{font-family:var(--texto);font-size:1rem;color:var(--tinta);padding:13px 16px;border-radius:16px;border:1.5px solid var(--linha);background:#fff;width:100%;transition:border-color .2s}
+.campo textarea{min-height:130px;resize:vertical}
+.campo input:focus,.campo textarea:focus{border-color:var(--tinta);outline:none}
+.erro{color:var(--telha);font-size:.9rem;min-height:1.2em;margin-bottom:8px}
+.confirmacao{text-align:center;padding:30px 10px}
+.confirmacao .ok{width:76px;height:76px;margin:0 auto 16px;border-radius:50%;background:var(--manteiga);display:grid;place-items:center;font-size:2rem}
+.confirmacao h3{font-size:2.2rem;margin-bottom:8px}
+.confirmacao p{color:var(--tinta-media)}
+
+/* ============================================================
+   RODAPÉ
+   ============================================================ */
+.rodape{background:var(--tinta);color:var(--creme);padding:48px 0 36px}
+.rodape .container{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:22px}
+.rodape .duvidas{width:100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin:0;padding-bottom:6px;font-size:.98rem;line-height:1.5}
+.rodape .duvidas dt{font-weight:700;margin-bottom:4px}
+.rodape .duvidas dd{margin:0;color:rgba(251,247,240,.78)}
+.rodape small{display:block;width:100%;opacity:.7;font-size:.88rem;border-top:1px solid rgba(251,247,240,.15);padding-top:20px}
+
+/* animação de entrada */
+.revela{opacity:0;transform:translateY(24px);transition:opacity .8s ease, transform .8s ease}
+.revela.visivel{opacity:1;transform:none}
+.atraso-1{transition-delay:.1s}.atraso-2{transition-delay:.2s}.atraso-3{transition-delay:.3s}
+
+/* ============================================================
+   RESPONSIVO
+   ============================================================ */
+@media (max-width:1120px){
+  .topo-acoes .btn{display:none}
+}
+@media (max-width:1024px){
+  .metricas{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .lado{gap:24px}
+  .servicos{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fotos-grade{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:900px){
+  .sanduiche{display:block}
+  .topo-acoes .btn{display:none}
+  .menu{position:fixed;top:68px;left:0;right:0;background:var(--creme);border-bottom:1px solid var(--linha);max-height:0;overflow:hidden;visibility:hidden;transition:max-height .35s ease, visibility .35s}
+  .menu.aberto{max-height:440px;visibility:visible}
+  .menu ul{flex-direction:column;gap:0;padding:6px 24px 22px}
+  .menu a{display:block;padding:14px 0;font-size:1.1rem;border-bottom:1px solid var(--linha)}
+  .menu a::after{display:none}
+  .menu .btn-menu{display:block;margin-top:14px}
+  .menu .btn-menu a{border:none;text-align:center;padding:13px 24px}
+  .capa{padding-top:100px}
+  .capa-grade,.sobre-grade,.contato-cartao{grid-template-columns:1fr}
+  .capa-foto{margin:30px auto 0;max-width:340px}
+
+
+  .planos{grid-template-columns:1fr;max-width:460px;margin-left:auto;margin-right:auto}
+  .passos{grid-template-columns:1fr}
+  .extras{grid-template-columns:1fr}
+  .depoimentos li{flex-basis:calc((100% - 18px)/2)}
+  .carrossel{grid-template-columns:minmax(0,1fr);gap:40px}
+  .ficha{align-self:start}
+  .redes{grid-template-columns:1fr}
+  .lado,.nicho-pet .lado{grid-template-columns:minmax(0,1fr);grid-template-rows:none;gap:24px}
+  .nicho-pet .estrela-pet{order:0}
+  .nicho-casa .intro{display:block}
+  .lista-num{margin:18px 0}
+  .case-destaque{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:center;padding:16px}
+  .case-destaque .video{margin:0;aspect-ratio:9/16;min-height:0}
+  .estrela-pet{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;text-align:left}
+  .foto-circulo{width:170px;height:170px;margin:0}
+  .sobre-foto{max-width:380px}
+  /* vídeos rolam de lado dentro do bloco, sem vazar a página */
+  .videos{margin-right:-24px;padding-right:24px;scroll-padding-left:0}
+  .videos li{flex-basis:max(180px,30%)}
+}
+@media (max-width:640px){
+  .botao-tabela{right:16px;bottom:16px;padding:0 18px;font-size:.95rem}
+  .botao-tabela.recolhido{opacity:0;visibility:hidden}
+  .janela-corpo{padding:20px 20px 22px}
+  .palco,.palco-topo{width:min(66vw,280px)}
+  .palco li.antes{transform:translateX(-14%) rotate(-6deg) scale(.93)}
+  .palco li.depois{transform:translateX(14%) rotate(6deg) scale(.93)}
+  .ficha h3{font-size:2.4rem;margin-bottom:16px}
+  .ficha .numeros{gap:10px;margin-bottom:20px}
+  .ficha .numeros div{padding:14px 18px}
+  .ficha .numeros dd{font-size:2.6rem}
+  .servicos{grid-template-columns:minmax(0,1fr)}
+  .rodape .duvidas{grid-template-columns:minmax(0,1fr);gap:18px}
+  .rolagem{display:none!important}
+  .linha-nicho{margin-bottom:32px}
+  body{font-size:1rem}
+  .container{padding:0 18px}
+  .videos{margin-right:-18px;padding-right:18px}
+  .videos li{flex-basis:62%}
+  .marcas .trilho li{width:84px;height:84px;margin:4px 6px;font-size:.72rem}
+  .conta{font-size:1.4rem}
+  .case-destaque{grid-template-columns:120px 1fr;gap:16px}
+  .case-destaque .formato{display:none}
+  .foto-circulo{width:128px;height:128px;padding:9px}
+  .estrela-pet p{font-size:1.35rem}
+  .fotos-grade{gap:10px}
+  .rede{padding:22px 20px}
+  .rede dd{font-size:2rem}
+  /* depoimentos rolam de lado no celular */
+  .depoimentos{margin-right:-18px;padding-right:18px}
+  .depoimentos li{flex-basis:84%}
+  .acoes .btn{flex:1 1 100%}
+  .capa-foto .sticker{left:-6px;bottom:50px}
+  .circulo-xadrez{right:-4px;width:76px;height:76px}
+  .diferenciais{grid-template-columns:1fr}
+  .metricas{gap:10px}
+  .metrica{padding:20px 16px}
+  .faixa-lista{padding:6px 14px}
+  .faixa-lista li{font-size:1.2rem}
+  .faixa-lista li+li::before{margin:0 9px}
+}
+@media (max-width:380px){
+  .topo .container{gap:8px}
+  .topo .logo{font-size:1.35rem}
+  .topo-acoes{gap:8px}
+  .idiomas button{min-width:30px;padding:0 5px;font-size:.78rem}
+  .metricas{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+  .revela{opacity:1;transform:none}
+  .trilho{width:auto}
+  .trilho ul{flex-wrap:wrap;justify-content:center;row-gap:6px}
+  .trilho ul[aria-hidden="true"]{display:none}
+}
+</style>
+</head>
+
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+<!-- ============================================================
+     CABEÇALHO
+     ============================================================ -->
+<header class="topo" id="topo">
+  <div class="container">
+    <a class="logo" href="#inicio" aria-label="Caroline Martí, início">Caroline <em>Martí</em></a>
+    <nav class="menu" id="menu" aria-label="Menu principal">
+      <ul>
+        <li><a href="#destaques">Trabalhos</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#midia-kit">Mídia kit</a></li>
+        <li><a href="#servicos">Serviços</a></li>
+        <li><a href="#pacotes">Pacotes</a></li>
+        <li class="btn-menu"><a class="btn btn-tinta" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20para%20a%20minha%20marca." target="_blank" rel="noopener noreferrer">Pedir orçamento</a></li>
+      </ul>
+    </nav>
+    <div class="topo-acoes">
+      <div class="idiomas" id="idiomas" role="group" aria-label="Idioma">
+        <button type="button" data-idioma="pt" lang="pt-BR" title="Português" aria-pressed="true">PT</button>
+        <button type="button" data-idioma="en" lang="en" title="English" aria-pressed="false">EN</button>
+        <button type="button" data-idioma="es" lang="es" title="Español" aria-pressed="false">ES</button>
+      </div>
+      <a class="btn btn-tinta" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20para%20a%20minha%20marca." target="_blank" rel="noopener noreferrer">Pedir orçamento</a>
+      <button class="sanduiche" id="botaoMenu" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main id="conteudo">
+
+<!-- ============================================================
+     CAPA
+     ============================================================ -->
+<section class="capa xadrez" id="inicio" aria-labelledby="titulo-capa">
+  <div class="container capa-grade">
+    <div class="capa-texto">
+      <div class="selos revela">
+        <span class="pilula manteiga">UGC creator</span>
+        <span class="pilula">Jundiaí, SP · Atendo todo o Brasil</span>
+      </div>
+      <h1 id="titulo-capa" class="revela atraso-1">Conteúdo de vida real que faz <em>sua marca vender.</em></h1>
+      <p class="descricao revela atraso-2">Roteiro, gravação e edição de vídeos e fotos para orgânico e anúncios. Beleza, casa, pet e bem-estar, com 8 anos de marketing digital por trás de cada gancho.</p>
+      <div class="acoes revela atraso-2">
+        <a class="btn btn-tinta" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20um%20or%C3%A7amento%20para%20a%20minha%20marca." target="_blank" rel="noopener noreferrer">Quero um orçamento</a>
+        <a class="btn btn-contorno" href="#midia-kit">Ver mídia kit</a>
+      </div>
+      <small class="revela atraso-3">Respondo em até 24h · entrega em até 5 dias úteis</small>
+    </div>
+
+    <div class="capa-foto revela atraso-2">
+      <a class="insta-topo" href="https://www.instagram.com/carolinemarti.l/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></svg>@carolinemarti.l
+      </a>
+      <div class="arco">
+        <!-- FOTO PRINCIPAL (em arco, proporção 4:5) -->
+        <div class="ph"><img src="imagens/capa-caroline.webp" alt="Caroline Martí sorrindo na sala de casa" fetchpriority="high"></div>
+      </div>
+      <span class="circulo-xadrez" aria-hidden="true"></span>
+      <div class="sticker">
+        <span class="numero">+3 mi</span>
+        <small><b>views no TikTok em 30 dias</b><br>L’Oréal Paris · abr/26</small>
+      </div>
+      <div class="capa-contato">
+        <a href="mailto:contato@carolinemarti.com.br"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>contato@carolinemarti.com.br</a>
+        <a href="https://wa.me/5511943695696" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/></svg>+55 11 94369-5696</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARCAS (lista no array MARCAS, no script) -->
+<section class="marcas" aria-labelledby="titulo-marcas">
+  <div class="container">
+    <h2 class="titulo-marcas" id="titulo-marcas" style="font-family:var(--texto)">+100 marcas já confiaram</h2>
+  </div>
+  <div class="marquee"><div class="trilho" id="trilhoMarcas"></div></div>
+</section>
+
+<!-- FAIXA MANTEIGA (lista no array FAIXA, no script) -->
+<div class="faixa"><ul class="faixa-lista" id="listaFaixa" aria-label="Nichos que eu atendo"></ul></div>
+
+<!-- ============================================================
+     MEUS DESTAQUES
+     ============================================================ -->
+<section class="secao" id="destaques" aria-labelledby="titulo-destaques">
+  <div class="container">
+    <div class="destaques-cabeca">
+      <div>
+        <span class="etiqueta revela">O que eu crio</span>
+        <h2 id="titulo-destaques" class="revela atraso-1">Meus <em class="grifo" style="color:var(--tinta)">destaques</em></h2>
+      </div>
+      <p class="revela atraso-2">Conteúdo pensado para reter nos 3 primeiros segundos e converter no final.</p>
+    </div>
+    <ul class="abas" data-ativa="destaques" aria-label="Nichos"></ul>
+
+    <!-- Os destaques são montados pelo array CASES, no script. -->
+    <div class="carrossel revela" id="resultados" role="group" aria-roledescription="carrossel" aria-label="Destaques">
+      <div>
+        <div class="palco-topo">
+          <span class="posicao" id="casePosicao" aria-live="polite"></span>
+          <div>
+            <button class="seta" type="button" id="caseAntes" aria-label="Destaque anterior">‹</button>
+            <button class="seta" type="button" id="caseDepois" aria-label="Próximo destaque">›</button>
+          </div>
+        </div>
+        <ul class="palco" id="palco"></ul>
+      </div>
+      <div class="fichas" id="fichas"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     NICHOS (os vídeos de cada nicho estão no objeto VIDEOS, no script)
+     ============================================================ -->
+
+<!-- BELEZA & MODA -->
+<section class="secao xadrez nicho-beleza" id="beleza" aria-labelledby="titulo-beleza">
+  <div class="container">
+    <span class="etiqueta">Nicho</span>
+    <h2 class="nicho-titulo revela" id="titulo-beleza">Beleza &amp; <em class="grifo" style="color:var(--tinta)">Moda</em></h2>
+    <ul class="abas" data-ativa="beleza" aria-label="Nichos"></ul>
+    <div class="lado">
+      <a class="case-destaque revela" href="https://www.youtube.com/shorts/Amo1BiBom2M">
+        <div class="video">
+          <div class="ph"><img src="capas/case-loreal.jpg" alt="Capa do case L’Oréal Paris" loading="lazy"></div>
+          <span class="formato">Problema x Solução</span>
+          <span class="play" aria-hidden="true"></span>
+        </div>
+        <div>
+          <span class="tag">Case em destaque</span>
+          <strong>L’Oréal Paris · Problema x Solução</strong>
+          <small>TikTok · abril/26</small>
+        </div>
+      </a>
+      <ul class="videos" data-nicho="beleza"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- CASA & ROTINA -->
+<section class="secao nicho-casa" id="casa" aria-labelledby="titulo-casa">
+  <div class="container">
+    <span class="etiqueta">Nicho</span>
+    <h2 class="nicho-titulo revela" id="titulo-casa">Casa &amp; <em class="grifo" style="color:var(--tinta)">rotina</em></h2>
+    <ul class="abas" data-ativa="casa" aria-label="Nichos"></ul>
+    <div class="lado">
+      <div class="intro revela">
+        <p>Produtos de limpeza, lavanderia, decoração e apps mostrados no meio da rotina real, na minha casa.</p>
+        <ol class="lista-num">
+          <li><span>01</span>How to use</li>
+          <li><span>02</span>Depoimento</li>
+          <li><span>03</span>Tutorial passo a passo</li>
+          <li><span>04</span>Antes e depois</li>
+        </ol>
+        <p class="ja-gravei">Já gravei para OMO, Comfort, Colormaq, Sam’s Club e Méliuz.</p>
+      </div>
+      <ul class="videos" data-nicho="casa"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- PET -->
+<section class="secao fundo-manteiga nicho-pet" id="pet" aria-labelledby="titulo-pet">
+  <div class="container">
+    <span class="etiqueta">Nicho</span>
+    <h2 class="nicho-titulo revela" id="titulo-pet">Pet, com a minha <em class="grifo" style="color:var(--tinta)">co-estrela</em></h2>
+    <ul class="abas" data-ativa="pet" aria-label="Nichos"></ul>
+    <div class="lado">
+      <div class="estrela-pet revela">
+        <div class="foto-circulo">
+          <div class="ph"><img src="imagens/chloe.webp" alt="Chloe, a border collie da Caroline, de lacinho azul" loading="lazy"></div>
+        </div>
+        <div>
+          <p>Produtos testados de verdade por uma border collie cheia de energia.</p>
+          <small><span>mordedores · alimentação</span> <span>acessórios · higiene</span></small>
+        </div>
+      </div>
+      <ul class="videos" data-nicho="pet"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- SAÚDE & BEM-ESTAR -->
+<section class="secao xadrez nicho-bemestar" id="bem-estar" aria-labelledby="titulo-bemestar">
+  <div class="container">
+    <span class="etiqueta">Nicho</span>
+    <h2 class="nicho-titulo revela" id="titulo-bemestar">Saúde &amp; <em class="grifo" style="color:var(--tinta)">bem-estar</em></h2>
+    <ul class="abas" data-ativa="bem-estar" aria-label="Nichos"></ul>
+    <div class="lado">
+      <div class="card-citacao revela">
+        <p class="citacao">Sou fisioterapeuta de formação. Falo de saúde com <em>responsabilidade</em>, sem promessa milagrosa.</p>
+        <div class="formatos"><b>Formatos que mais funcionam aqui:</b>Educativo · Storytelling · Testemunhal</div>
+      </div>
+      <ul class="videos" data-nicho="bem-estar"></ul>
+    </div>
+  </div>
+</section>
+
+<!-- VIAGEM & GASTRONOMIA -->
+<section class="secao nicho-viagem" id="viagem" aria-labelledby="titulo-viagem">
+  <div class="container">
+    <span class="etiqueta">Nicho</span>
+    <h2 class="nicho-titulo revela" id="titulo-viagem">Viagem &amp; <em class="grifo" style="color:var(--tinta)">gastronomia</em></h2>
+    <ul class="abas" data-ativa="viagem" aria-label="Nichos"></ul>
+    <ul class="videos" data-nicho="viagem"></ul>
+  </div>
+</section>
+
+<!-- FOTOS QUE VENDEM -->
+<section class="secao fundo-manteiga" id="fotos" aria-labelledby="titulo-fotos">
+  <div class="container">
+    <span class="etiqueta">Para feed, e-commerce e materiais de marca</span>
+    <h2 class="revela" id="titulo-fotos" style="margin-bottom:36px">Fotos que <em>vendem</em></h2>
+    <!-- FOTOS: para trocar, mude o arquivo na pasta "imagens" (proporção 4:5) -->
+    <ul class="fotos-grade">
+      <li class="revela"><div class="ph"><img src="imagens/ugc-omo.webp" alt="Caroline segurando a embalagem de OMO Ciclo Rápido" loading="lazy"></div></li>
+      <li class="revela atraso-1"><div class="ph"><img src="imagens/ugc-bubble-dry.webp" alt="Border collie ao lado do banho a seco Bubble Dry" loading="lazy"></div></li>
+      <li class="revela atraso-2"><div class="ph"><img src="imagens/ugc-agua-micelar.webp" alt="Caroline com a água micelar L’Oréal Paris ao lado do rosto" loading="lazy"></div></li>
+      <li class="revela atraso-3"><div class="ph"><img src="imagens/ugc-sorvete.webp" alt="Sorvete na casquinha com biscoito, em primeiro plano" loading="lazy"></div></li>
+      <li class="revela"><div class="ph"><img src="imagens/ugc-tenis.webp" alt="Caroline mostrando um par de tênis bege" loading="lazy"></div></li>
+      <li class="revela atraso-1"><div class="ph"><img src="imagens/ugc-gloss.webp" alt="Close de lábios com aplicação de gloss" loading="lazy"></div></li>
+      <li class="revela atraso-2"><div class="ph"><img src="imagens/ugc-limpeza-pele.webp" alt="Caroline durante uma limpeza de pele" loading="lazy"></div></li>
+      <li class="revela atraso-3"><div class="ph"><img src="imagens/ugc-petiscos.webp" alt="Border collie na grama com petiscos Crock Snack e MedSnack" loading="lazy"></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     SOBRE MIM
+     ============================================================ -->
+<section class="secao xadrez" id="sobre" aria-labelledby="titulo-sobre">
+  <div class="container sobre-grade">
+    <div class="sobre-foto revela">
+      <!-- FOTO DO SOBRE (proporção 4:5) -->
+      <div class="ph"><img src="imagens/sobre-caroline-chloe.webp" alt="Caroline ao ar livre com a border collie Chloe" loading="lazy"></div>
+    </div>
+    <div class="sobre-cartao revela atraso-1">
+      <span class="etiqueta">Sobre mim</span>
+      <h2 id="titulo-sobre">Fisioterapeuta de formação, <em>marketeira</em> há 8 anos, criadora por escolha.</h2>
+      <p>Sou mulher 35+, vivo uma rotina real de treino, corrida, casa e muito tempo com minha border collie. Já morei em Barcelona e Fortaleza e viajei por mais de 10 países. Junto estratégia e estética: meu conteúdo é bonito, mas é pensado pra converter.</p>
+      <ul class="diferenciais">
+        <li><b>iPhone 16 Pro, 4K</b>gravação e edição inclusas</li>
+        <li><b>Roteiro estratégico</b>foco em retenção e venda</li>
+        <li><b>Pronto para ads</b>TikTok, Meta, Pinterest, YouTube</li>
+        <li><b>2 revisões por vídeo</b>inclusas</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     MÍDIA KIT (números no array METRICAS e redes no array REDES)
+     ============================================================ -->
+<section class="secao" id="midia-kit" aria-labelledby="titulo-midia">
+  <div class="container">
+    <span class="etiqueta">Mídia kit</span>
+    <h2 class="revela" id="titulo-midia" style="margin-bottom:36px">Meus números e <em>quem me assiste</em></h2>
+    <ul class="metricas" id="listaMetricas"></ul>
+    <ul class="redes" id="listaRedes"></ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     O QUE AS MARCAS DIZEM (array DEPOIMENTOS)
+     ============================================================ -->
+<section class="secao fundo-tinta" id="depoimentos" aria-labelledby="titulo-depo">
+  <div class="container">
+    <span class="etiqueta" style="color:var(--manteiga)">Depoimentos</span>
+    <div class="linha-nicho depo-cabeca"><h2 class="revela" id="titulo-depo">O que as marcas <em style="color:var(--manteiga)">dizem</em></h2></div>
+    <ul class="depoimentos" id="listaDepoimentos"></ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVIÇOS (o botão abre o WhatsApp com a mensagem já escrita)
+     ============================================================ -->
+<section class="secao xadrez" id="servicos" aria-labelledby="titulo-servicos">
+  <div class="container">
+    <span class="etiqueta">Serviços</span>
+    <h2 class="revela" id="titulo-servicos" style="margin-bottom:36px">O que eu posso <em class="grifo" style="color:var(--tinta)">criar</em> para a sua marca</h2>
+    <ul class="servicos">
+      <li class="servico escuro revela">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.5"/></svg>
+        <h3>Criativos para anúncios</h3>
+        <p>Vídeos pensados para anunciar: gancho forte nos 3 primeiros segundos e conversão no final.</p>
+        <ul><li>Meta</li><li>TikTok</li><li>Pinterest e YouTube</li></ul>
+        <a class="btn btn-manteiga" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20criativos%20para%20an%C3%BAncios." target="_blank" rel="noopener noreferrer" aria-label="Quero esse: Criativos para anúncios">Quero esse</a>
+      </li>
+      <li class="servico revela atraso-1">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8.5 10V6.5a3.5 3.5 0 0 1 7 0V10"/></svg>
+        <h3>UGC para e-commerce</h3>
+        <p>Seu produto em uso real, para a pessoa se ver usando e comprar na sua loja.</p>
+        <ul><li>Review</li><li>Unboxing</li><li>How to use</li></ul>
+        <a class="btn btn-contorno" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20UGC%20para%20e-commerce." target="_blank" rel="noopener noreferrer" aria-label="Quero esse: UGC para e-commerce">Quero esse</a>
+      </li>
+      <li class="servico revela atraso-2">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h3l9 5V5l-9 5H4Z"/><path d="M7 14l1.5 6h2.5l-1.3-4.6"/><path d="M19 9.5a4 4 0 0 1 0 5"/></svg>
+        <h3>Publi no meu perfil</h3>
+        <p>Sua marca no meu Instagram e no meu TikTok, para quem já me acompanha.</p>
+        <ul><li>Reels</li><li>Stories</li><li>TikTok</li></ul>
+        <a class="btn btn-contorno" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20publi%20no%20seu%20perfil." target="_blank" rel="noopener noreferrer" aria-label="Quero esse: Publi no meu perfil">Quero esse</a>
+      </li>
+      <li class="servico revela atraso-3">
+        <svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h4l1.8-3h6.4L17 8h4v12H3V8Z"/><circle cx="12" cy="13.5" r="3.7"/></svg>
+        <h3>Fotos UGC</h3>
+        <p>Fotos do produto na rotina, para o site, as redes e os anúncios.</p>
+        <ul><li>Produto em uso</li><li>Detalhes e textura</li><li>Pet, com a Chloe</li></ul>
+        <a class="btn btn-contorno" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20saber%20mais%20sobre%20fotos%20UGC." target="_blank" rel="noopener noreferrer" aria-label="Quero esse: Fotos UGC">Quero esse</a>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     PACOTES (arrays PLANOS e AVULSOS)
+     ============================================================ -->
+<section class="secao" id="pacotes" aria-labelledby="titulo-pacotes">
+  <div class="container">
+    <span class="etiqueta">Como funciona</span>
+    <h2 class="revela" id="titulo-pacotes" style="margin-bottom:30px"><em>Pacotes</em></h2>
+
+    <ol class="passos">
+      <li class="passo revela"><span>01</span><h3>Briefing</h3><p>Alinhamos tom, formato, referências e o que a marca precisa comunicar.</p></li>
+      <li class="passo revela atraso-1"><span>02</span><h3>Produção</h3><p>Crio o roteiro, gravo e edito. Tudo em até 5 dias úteis após aprovação.</p></li>
+      <li class="passo revela atraso-2"><span>03</span><h3>Entrega</h3><p>Vídeo editado em alta qualidade, pronto pro orgânico e pra ads.</p></li>
+    </ol>
+
+    <!-- CONDIÇÃO ESPECIAL: para esconder, mude MOSTRAR_BLACK para false no script -->
+    <div class="black" id="faixaBlack">
+      <div>
+        <span class="etiqueta">Condição especial</span>
+        <strong>Pacotes de Black</strong>
+        <small>Esquenta, Funil completo e Volume pra anúncio com até 20% off · fechamento até 17/11</small>
+      </div>
+      <a class="btn btn-manteiga" href="https://wa.me/5511943695696" target="_blank" rel="noopener noreferrer">Ver pacotes de Black →</a>
+    </div>
+
+    <ul class="planos" id="listaPlanos"></ul>
+
+
+    <div class="extras">
+      <div class="avulsos revela">
+        <h3>Avulsos</h3>
+        <ul id="listaAvulsos"></ul>
+      </div>
+      <div class="sob-medida revela atraso-1">
+        <div>
+          <h3>Pacote sob medida</h3>
+          <p>Precisa de recorrência mensal, mais fotos ou outro formato? Monto um pacote para a sua marca.</p>
+          <a class="btn btn-contorno" href="https://wa.me/5511943695696?text=Oi%2C%20Caroline%21%20Vi%20o%20seu%20portf%C3%B3lio%20e%20quero%20montar%20um%20pacote%20sob%20medida%20para%20a%20minha%20marca." target="_blank" rel="noopener noreferrer">Montar meu pacote</a>
+        </div>
+      </div>
+    </div>
+    <p class="frete">Frete e envio dos produtos por conta da marca.</p>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTATO
+     ============================================================ -->
+<section class="secao xadrez" id="contato" aria-labelledby="titulo-contato">
+  <div class="container">
+    <div class="contato-cartao">
+      <div class="intro revela">
+        <span class="etiqueta">Contato</span>
+        <h2 id="titulo-contato">Vamos criar <em>juntos?</em></h2>
+        <p style="margin-top:16px">Me conta sobre o produto e eu te mando uma ideia de roteiro junto com o orçamento.</p>
+        <div class="canais">
+          <a class="canal" href="https://wa.me/5511943695696" target="_blank" rel="noopener noreferrer">
+            <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.6-4.6A8.5 8.5 0 1 1 8 19.6z"/></svg></span>
+            <span><strong>Chamar no WhatsApp</strong><small>+55 11 94369-5696</small></span>
+          </a>
+          <a class="canal" href="mailto:contato@carolinemarti.com.br">
+            <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span><strong>E-mail</strong><small>contato@carolinemarti.com.br</small></span>
+          </a>
+          <a class="canal" href="https://www.instagram.com/carolinemarti.l/" target="_blank" rel="noopener noreferrer">
+            <span class="icone" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></span>
+            <span><strong>Instagram</strong><small>@carolinemarti.l</small></span>
+          </a>
+        </div>
+      </div>
+
+      <div class="revela atraso-1">
+        <!-- FORMULÁRIO: vai direto para o e-mail da constante EMAIL_FORMULARIO, no script. -->
+        <form id="formContato" novalidate>
+          <div class="campo"><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" required></div>
+          <div class="campo"><label for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="campo"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" required placeholder="Conta sobre a marca e o produto"></textarea></div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+          <p class="erro" id="erroForm" aria-live="polite"></p>
+          <button class="btn btn-tinta" type="submit" id="botaoForm">Enviar mensagem →</button>
+        </form>
+        <div class="confirmacao" id="confirmacao" hidden tabindex="-1">
+          <div class="ok" aria-hidden="true">✦</div>
+          <h3>Mensagem enviada!</h3>
+          <p id="textoConfirmacao"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="rodape">
+  <div class="container">
+    <dl class="duvidas">
+      <div><dt>Em quanto tempo fica pronto?</dt><dd>Em até 5 dias úteis após aprovação.</dd></div>
+      <div><dt>Por quanto tempo posso usar em ads?</dt><dd>3 meses no pacote Básico e 6 meses no Intermediário e no Avançado.</dd></div>
+      <div><dt>Quem paga o envio do produto?</dt><dd>O frete e o envio ficam por conta da marca.</dd></div>
+    </dl>
+    <small>© <span id="ano">2026</span> Caroline Martí · UGC creator · Jundiaí, SP · @carolinemarti.l</small>
+  </div>
+</footer>
+
+<!-- PLAYER DE VÍDEO -->
+<!-- TABELA E PACOTES: a janelinha só abre com o clique no botão flutuante -->
+<button class="botao-tabela" type="button" id="botaoTabela" aria-haspopup="dialog">
+  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M3 4.5A1.5 1.5 0 0 1 4.500 3h7.100a2 2 0 0 1 1.400.600l7.600 7.600a2 2 0 0 1 0 2.800l-6.600 6.600a2 2 0 0 1-2.800 0L3.600 13A2 2 0 0 1 3 11.600V4.500Zm4.500 4.500a1.500 1.500 0 1 0 0-3 1.500 1.500 0 0 0 0 3Z"/></svg>
+  Tabela e pacotes
+</button>
+<dialog class="janela" id="janelaTabela" aria-labelledby="tituloTabela">
+  <div class="janela-corpo">
+    <button class="janela-fechar" type="button" aria-label="Fechar">×</button>
+    <form id="formTabela" novalidate>
+      <h2 id="tituloTabela">Quer receber a minha <em>tabela?</em></h2>
+      <p>Me conta quem é você e eu te mando os valores e as opções de pacotes pelo WhatsApp.</p>
+      <div class="campo"><label for="tabNome">Seu nome</label><input id="tabNome" name="nome" type="text" autocomplete="name" required></div>
+      <div class="campo"><label for="tabMarca">Nome da marca</label><input id="tabMarca" name="marca" type="text" autocomplete="organization" required></div>
+      <div class="campo"><label for="tabWhats">Seu WhatsApp, com DDD</label><input id="tabWhats" name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required></div>
+      <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
+      <p class="erro" id="erroTabela" aria-live="polite"></p>
+      <button class="btn btn-tinta" type="submit">Quero receber</button>
+    </form>
+    <div class="confirmacao" id="okTabela" hidden tabindex="-1">
+      <div class="ok" aria-hidden="true">✦</div>
+      <h3>Pedido enviado!</h3>
+      <p id="textoTabela"></p>
+    </div>
+  </div>
+</dialog>
+
+<dialog class="player" id="player" aria-labelledby="playerTitulo">
+  <div class="player-topo">
+    <span id="playerTitulo"></span>
+    <button class="player-fechar" type="button" aria-label="Fechar vídeo">×</button>
+  </div>
+  <div class="player-tela"></div>
+</dialog>
+
+<script>
+/* ============================================================
+   DADOS EDITÁVEIS: mude aqui, o HTML se monta sozinho.
+   ============================================================ */
+
+// E-mail que recebe as mensagens do formulário (pelo serviço gratuito FormSubmit).
+// No primeiro envio, o FormSubmit manda um e-mail de ativação: clique no link dele uma única vez.
+// Depois de ativar, você pode trocar o e-mail aqui pelo código que eles enviam.
+const EMAIL_FORMULARIO = "contato@carolinemarti.com.br";
+
+// Mostrar a faixa "Pacotes de Black"? (true ou false)
+const MOSTRAR_BLACK = false;
+
+// ABAS DE NICHO: texto do botão e o id da seção para onde ele leva
+const ABAS = [
+  { texto:"Destaques",            alvo:"destaques" },
+  { texto:"Beleza",               alvo:"beleza" },
+  { texto:"Casa",                 alvo:"casa" },
+  { texto:"Pet",                  alvo:"pet" },
+  { texto:"Bem-estar",            alvo:"bem-estar" },
+  { texto:"Viagem & gastronomia", alvo:"viagem" }
+];
+
+// MARCAS: círculos que rolam abaixo da capa
+//   logo: caminho da imagem quadrada, exemplo "logos/dove.webp" ("" = mostra o nome no lugar do logo)
+const MARCAS = [
+  { nome:"L’Oréal Paris", logo:"logos/loreal-paris.webp" },
+  { nome:"Dove", logo:"logos/dove.webp" },
+  { nome:"OMO", logo:"logos/omo.webp" },
+  { nome:"Comfort", logo:"logos/comfort.webp" },
+  { nome:"Sam’s Club", logo:"logos/sams-club.webp" },
+  { nome:"Méliuz", logo:"logos/meliuz.webp" },
+  { nome:"Brinox", logo:"logos/brinox.webp" },
+  { nome:"Gummy", logo:"logos/gummy.webp" },
+  { nome:"Sallve", logo:"logos/sallve.webp" },
+  { nome:"Mahogany", logo:"logos/mahogany.webp" },
+  { nome:"Vitao", logo:"logos/vitao.webp" },
+  { nome:"Colormaq", logo:"logos/colormaq.webp" },
+  { nome:"Weasy", logo:"logos/weasy.webp" },
+  { nome:"Magalu", logo:"logos/magalu.webp" },
+  { nome:"Pantene", logo:"logos/pantene.webp" },
+  { nome:"L’Oréal Paris Elseve", logo:"logos/loreal-elseve.webp" },
+  { nome:"Principia", logo:"logos/principia.webp" },
+  { nome:"Risqué", logo:"logos/risque.webp" },
+  { nome:"Frebo Pet", logo:"logos/frebo-pet.webp" },
+  { nome:"Aggivita", logo:"logos/aggivita.webp" },
+  { nome:"Alobela", logo:"logos/alobela.webp" },
+  { nome:"Alyne Cosméticos", logo:"logos/alyne-cosmeticos.webp" },
+  { nome:"Bari Cream", logo:"logos/baricream.webp" },
+  { nome:"Amakha Paris", logo:"logos/amakha-paris.webp" },
+  { nome:"Amend", logo:"logos/amend.webp" },
+  { nome:"Articula Life", logo:"logos/articula-life.webp" },
+  { nome:"Betterwell", logo:"" },
+  { nome:"Astana", logo:"logos/astana.webp" },
+  { nome:"Aura Beauty", logo:"logos/aura.webp" },
+  { nome:"Bossa 85", logo:"logos/bossa-85.webp" },
+  { nome:"Bolzani", logo:"" },
+  { nome:"Caldos Olívia", logo:"logos/caldos-olivia.webp" },
+  { nome:"Cartão de TODOS", logo:"logos/cartao-de-todos.webp" },
+  { nome:"Contém 1g", logo:"logos/contem-1g.webp" },
+  { nome:"Brilho Novo", logo:"" },
+  { nome:"Cora", logo:"logos/cora.webp" },
+  { nome:"Design Casa", logo:"logos/designcasa.webp" },
+  { nome:"Enaldinho", logo:"logos/enaldinho.webp" },
+  { nome:"Coala", logo:"logos/coala.webp" },
+  { nome:"Ezoo", logo:"logos/ezoo.webp" },
+  { nome:"Fortal em Dobro", logo:"logos/fortal-em-dobro.webp" },
+  { nome:"Glútein", logo:"logos/glutein.webp" },
+  { nome:"Free Smile", logo:"" },
+  { nome:"Golden Bee", logo:"logos/golden-bee.webp" },
+  { nome:"Herédia", logo:"logos/heredia.webp" },
+  { nome:"Kokeshi", logo:"logos/kokeshi.webp" },
+  { nome:"Hille", logo:"" },
+  { nome:"Lijoux", logo:"logos/lijoux.webp" },
+  { nome:"Mais Mu", logo:"logos/mais-mu.webp" },
+  { nome:"Meoky", logo:"logos/meoky.webp" },
+  { nome:"Konjac", logo:"" },
+  { nome:"Movie Fitness", logo:"logos/movie.webp" },
+  { nome:"Nação Verde", logo:"logos/nacao.webp" },
+  { nome:"Nicephotos", logo:"logos/nicephotos.webp" },
+  { nome:"Nada", logo:"" },
+  { nome:"Onocaps", logo:"logos/onocaps.webp" },
+  { nome:"Ortopés", logo:"logos/ortopes.webp" },
+  { nome:"Passagens Europa", logo:"logos/passagens-europa.webp" },
+  { nome:"Pibe", logo:"logos/pibe.webp" },
+  { nome:"Pipizito", logo:"logos/pipizito.webp" },
+  { nome:"Pró Corpo", logo:"logos/pro-corpo.webp" },
+  { nome:"Prohall", logo:"logos/prohall.webp" },
+  { nome:"Pipo Enxovais", logo:"logos/pipo.webp" },
+  { nome:"Rangali", logo:"logos/rangali.webp" },
+  { nome:"Renova Be", logo:"logos/renovabe.webp" },
+  { nome:"Rituária", logo:"logos/rituaria.webp" },
+  { nome:"Podi", logo:"" },
+  { nome:"Rizzy", logo:"logos/rizzy.webp" },
+  { nome:"Rosa Selvagem", logo:"logos/rosa.webp" },
+  { nome:"Sace Lady", logo:"logos/sace-lady.webp" },
+  { nome:"Quarxery", logo:"logos/quarxery.webp" },
+  { nome:"San Paolo", logo:"logos/san-paolo.webp" },
+  { nome:"Spoiler", logo:"logos/spoiler.webp" },
+  { nome:"Teeva", logo:"logos/teeva.webp" },
+  { nome:"Simple", logo:"logos/simple.webp" },
+  { nome:"Toda Up", logo:"logos/todaup.webp" },
+  { nome:"UCBVET", logo:"logos/ucbvet.webp" },
+  { nome:"Ulanzi", logo:"logos/ulanzi.webp" },
+  { nome:"YCZ", logo:"logos/ycz.webp" },
+  { nome:"Wellness", logo:"logos/wellness.webp" },
+  { nome:"Zcco", logo:"logos/zcco.webp" }
+];
+
+// FAIXA MANTEIGA
+const FAIXA = ["haircare","skincare","selfcare","casa","pet","bem-estar","viagem","tec","gastronomia"];
+
+// VÍDEOS POR NICHO
+//   formato: etiqueta no canto | titulo: texto embaixo | link: endereço do vídeo ("" = sem link)
+//   arquivo: vídeo na pasta "videos" (toca direto na página). Sem arquivo, usa o player do YouTube,
+//   que também abre na própria página, mas só funciona com o site no ar
+//   capa: caminho da imagem, exemplo "capas/casa-air-fryer.jpg" ("" = bloco com degradê)
+const VIDEOS = {
+  "beleza": [
+    { formato:"Educativo", titulo:"Selfcare", link:"https://www.youtube.com/shorts/ntYvXO0UgZ8", capa:"capas/selfcare-cuticulagem.jpg" },
+    { formato:"Demonstração", titulo:"Haircare", link:"https://www.youtube.com/shorts/OZaSZ3eD2DY", capa:"capas/haircare-pre-shampoo.jpg" },
+    { formato:"Review", titulo:"Haircare", link:"https://www.youtube.com/shorts/wBpmMNlu2_I", capa:"capas/haircare-secador.jpg", arquivo:"videos/haircare-secador.mp4" },
+    { formato:"Aesthetic", titulo:"Semijóias", link:"https://www.youtube.com/shorts/TWGKqq5QFs0", capa:"capas/semijoias.jpg", arquivo:"videos/semijoias.mp4" },
+    { formato:"How to use", titulo:"Skincare", link:"https://www.youtube.com/shorts/UjHT_7PcNAM", capa:"capas/skincare-solar.jpg", arquivo:"videos/skincare-solar.mp4" },
+    { formato:"Trend", titulo:"Moda", link:"https://www.youtube.com/shorts/IGUSGJYG0zo", capa:"capas/moda-tenis.jpg", arquivo:"videos/moda-tenis.mp4" },
+    { formato:"Depoimento", titulo:"Bodycare", link:"https://www.youtube.com/shorts/X3cF_xk4fs0", capa:"capas/bodycare-hidratante.jpg", arquivo:"videos/bodycare-hidratante.mp4" },
+    { formato:"How to use", titulo:"Bodycare", link:"https://www.youtube.com/shorts/Qwxlqptj-Zw", capa:"capas/bodycare-esfoliante.jpg", arquivo:"videos/bodycare-esfoliante.mp4" }
+  ],
+  "casa": [
+    { formato:"Demonstração", titulo:"Panelas Brinox", link:"https://www.youtube.com/shorts/cnmYHetlu5I", capa:"capas/casa-brinox.jpg", arquivo:"videos/casa-brinox.mp4" },
+    { formato:"Demonstração", titulo:"Receita na air fryer", link:"https://www.youtube.com/shorts/q1lPHTZPhhs", capa:"capas/casa-air-fryer.jpg", arquivo:"videos/casa-air-fryer.mp4" },
+    { formato:"Problema x Solução", titulo:"Bebedouro", link:"https://www.youtube.com/shorts/rxXJGAXpdK4", capa:"capas/casa-bebedouro.jpg", arquivo:"videos/casa-bebedouro.mp4" },
+    { formato:"Data comemorativa", titulo:"Pãozinho de Halloween", link:"https://www.youtube.com/shorts/fqyyxukBIss", capa:"capas/casa-halloween.jpg", arquivo:"videos/casa-halloween.mp4" },
+    { formato:"How to use", titulo:"Lava roupas", link:"https://www.youtube.com/shorts/uKqo3z4zKwE", capa:"capas/casa-lava-roupas.jpg", arquivo:"videos/casa-lava-roupas.mp4" }
+  ],
+  "pet": [
+    { formato:"Demonstração", titulo:"Alimentação", link:"https://www.youtube.com/shorts/d1VyDkB_qJ0", capa:"capas/pet-alimentacao.jpg", arquivo:"videos/pet-alimentacao.mp4" },
+    { formato:"Unboxing", titulo:"Banheiro pet", link:"https://www.youtube.com/shorts/BgCTjXcV1Ss", capa:"capas/pet-banheiro.jpg", arquivo:"videos/pet-banheiro.mp4" },
+    { formato:"Review", titulo:"Petisco para remédio", link:"https://www.youtube.com/shorts/geUoo5QRwqM", capa:"capas/pet-petisco-remedio.jpg", arquivo:"videos/pet-petisco-remedio.mp4" },
+    { formato:"Depoimento", titulo:"Mordedores naturais", link:"https://www.youtube.com/shorts/ycnlx79Y8kM", capa:"capas/pet-mordedores.jpg", arquivo:"videos/pet-mordedores.mp4" },
+    { formato:"Review", titulo:"Bebedouro pet", link:"https://www.youtube.com/shorts/ZXZBDV8uMic", capa:"capas/pet-bebedouro.jpg", arquivo:"videos/pet-bebedouro.mp4" }
+  ],
+  "bem-estar": [
+    { formato:"Rotina", titulo:"Gummy · 3 momentos", link:"https://www.youtube.com/shorts/qR_naRu9ky4", capa:"capas/bem-gummy-momentos.jpg", arquivo:"videos/bem-gummy-momentos.mp4" },
+    { formato:"Esquete", titulo:"Gummy · na bolsa", link:"https://www.youtube.com/shorts/ok8Z1P_rXBk", capa:"capas/bem-gummy-bolsa.jpg", arquivo:"videos/bem-gummy-bolsa.mp4" },
+    { formato:"Storytelling", titulo:"Fitness", link:"https://www.youtube.com/shorts/UdG0Rlyi0NQ", capa:"capas/bem-fitness.jpg", arquivo:"videos/bem-fitness.mp4" },
+    { formato:"Storytelling", titulo:"Cartão Saúde", link:"https://www.youtube.com/shorts/8sZnfJrCLhI", capa:"capas/bem-cartao-saude.jpg", arquivo:"videos/bem-cartao-saude.mp4" },
+    { formato:"Educativo", titulo:"Suplemento", link:"https://www.youtube.com/shorts/1PszpZwkjkY", capa:"capas/bem-suplemento.jpg", arquivo:"videos/bem-suplemento.mp4" },
+    { formato:"Experiência", titulo:"Clínica estética", link:"https://www.youtube.com/shorts/w4alSNyjJBA", capa:"capas/bem-clinica.jpg", arquivo:"videos/bem-clinica.mp4" },
+    { formato:"Depoimento", titulo:"Teste alergia alimentar", link:"https://www.youtube.com/shorts/AhlK0XRWhts", capa:"capas/bem-teste-alergia.jpg", arquivo:"videos/bem-teste-alergia.mp4" }
+  ],
+  "viagem": [
+    { formato:"Depoimento", titulo:"Agência de viagem", link:"https://www.youtube.com/shorts/mPrv-Nru5N0", capa:"capas/viagem-agencia.jpg", arquivo:"videos/viagem-agencia.mp4" },
+    { formato:"Review", titulo:"Hotel Ceará", link:"https://www.youtube.com/shorts/G0MCu_waw9I", capa:"capas/viagem-hotel-ceara.jpg", arquivo:"videos/viagem-hotel-ceara.mp4" },
+    { formato:"Review", titulo:"Hotel Miami", link:"https://www.youtube.com/shorts/KEIbKVc1d10", capa:"capas/viagem-hotel-miami.jpg" },
+    { formato:"Experiência", titulo:"Restaurante", link:"https://www.youtube.com/shorts/cLxy5iHHYtc", capa:"capas/viagem-restaurante.jpg", arquivo:"videos/viagem-restaurante.mp4" },
+    { formato:"Experiência", titulo:"Gelateria", link:"https://www.youtube.com/shorts/tV1E93Pugg4", capa:"capas/viagem-gelateria.jpg", arquivo:"videos/viagem-gelateria.mp4" }
+  ]
+};
+
+// MÉTRICAS DO MÍDIA KIT (contador animado). valor usa ponto para decimal.
+const METRICAS = [
+  { valor:400, casas:0, prefixo:"+", sufixo:"",    rotulo:"vídeos entregues" },
+  { valor:133, casas:0, prefixo:"+", sufixo:"",    rotulo:"marcas atendidas" },
+  { valor:5.2, casas:1, prefixo:"",  sufixo:" mi", rotulo:"views somadas" },
+  { valor:8,   casas:0, prefixo:"",  sufixo:" anos", rotulo:"de marketing digital" }
+];
+
+// REDES: dados dos prints de insights (atualize os números e o período)
+const REDES = [
+  { nome:"Instagram", perfil:"@carolinemarti.l", link:"https://www.instagram.com/carolinemarti.l/",
+    periodo:"Insights de 27 de novembro a 26 de dezembro de 2026",
+    dados:[
+      { valor:"3.667",    rotulo:"seguidores, +1.727 em 30 dias" },
+      { valor:"520,9 mil", rotulo:"visualizações em 30 dias" },
+      { valor:"129,9 mil", rotulo:"visualizadores em 30 dias" },
+      { valor:"91,3%",    rotulo:"do público são mulheres" },
+      { valor:"53,9%",    rotulo:"têm de 35 a 54 anos" },
+      { valor:"89,3%",    rotulo:"do público está no Brasil" }
+    ] },
+  { nome:"TikTok", perfil:"@carolinemarti.l", link:"https://www.tiktok.com/@carolinemarti.l",
+    periodo:"Análise de 28 de novembro a 25 de dezembro de 2026",
+    dados:[
+      { valor:"5.195",    rotulo:"seguidores" },
+      { valor:"43,1 mil", rotulo:"visualizações em 28 dias" },
+      { valor:"30,4 mil", rotulo:"espectadores em 28 dias" },
+      { valor:"63%",      rotulo:"dos espectadores são mulheres" },
+      { valor:"19,3 mil", rotulo:"curtidas no perfil" },
+      { valor:"3 mi",     rotulo:"de views no vídeo mais visto" }
+    ] }
+];
+
+// CASES: os destaques com resultado. Copie um bloco { ... } para adicionar outro: as setas se ajustam sozinhas.
+//   numeros: um ou mais resultados, só com dados reais
+//   frase, estrategia, depoimento e link são opcionais: sem eles, a parte não aparece
+//   arquivo: vídeo na pasta "videos"; sem arquivo, usa o link do YouTube em "youtube"
+const CASES = [
+  { marca:"L’Oréal Paris", onde:"TikTok · abril/26", capa:"capas/case-loreal.jpg",
+    arquivo:"", youtube:"https://www.youtube.com/shorts/Amo1BiBom2M",
+    numeros:[ { valor:"+3 mi", rotulo:"visualizações em menos de 30 dias" } ],
+    frase:"A estratégia foi:",
+    estrategia:[
+      "Mostrar problema x solução com protetor solar + base",
+      "Reter nos 3 primeiros segundos",
+      "Converter no final"
+    ],
+    depoimento:"",
+    link:"https://www.tiktok.com/@carolinemarti.l/video/7626147028216597778", textoLink:"Assistir no TikTok ↗" },
+  { marca:"Sam’s Club", onde:"Instagram", capa:"capas/case-sams-club.jpg",
+    arquivo:"", youtube:"https://www.youtube.com/shorts/aEZyRrUn1OU",
+    numeros:[ { valor:"+60k", rotulo:"views no perfil da marca" }, { valor:"+29k", rotulo:"views no meu perfil" } ],
+    frase:"O mesmo vídeo performou no orgânico e na página oficial.",
+    estrategia:[], depoimento:"", link:"", textoLink:"" }
+];
+
+// DEPOIMENTOS: o texto é o das mensagens das marcas, sem nome de pessoa, telefone ou e-mail.
+//   marca e logo: aparecem no círculo do card; sem logo, o círculo mostra aspas
+//   nota: preencha só quando a avaliação tiver estrelas; senão, deixe 0
+// Para adicionar, copie uma linha: o card novo entra na fileira sozinho.
+const DEPOIMENTOS = [
+  { marca:"Gummy", logo:"logos/gummy.webp", nota:5, origem:"Avaliação da marca", texto:"Gostaríamos de agradecer pelo seu empenho em nossa campanha. Sua parceria e autenticidade fizeram toda a diferença no conteúdo. Obrigada por fazer parte dessa jornada com a gente!" },
+  { marca:"Ortopés", logo:"logos/ortopes.webp", nota:0, origem:"Mensagem no WhatsApp", texto:"Ficou muitoooo bommm! Era isso que eu precisava, bem mais natural, ficou muito bacana. Aprovado!" },
+  { marca:"Mahogany", logo:"logos/mahogany.webp", nota:5, origem:"Avaliação da marca", texto:"Conteúdo super bem feito! Adoramos tê-la conosco!" },
+  { marca:"Frebo Pet", logo:"logos/frebo-pet.webp", nota:0, origem:"Mensagem no WhatsApp", texto:"Ficou perfeeeito, Carol! Ameeeii" },
+  { marca:"Lijoux", logo:"logos/lijoux.webp", nota:5, origem:"Avaliação da marca", texto:"Trabalho impecável! Você foi muito criativa! Encantada!!" },
+  { marca:"Alobela", logo:"logos/alobela.webp", nota:5, origem:"Avaliação da marca", texto:"Os conteúdos foram entregue dentro do prazo e de ótima qualidade, super aprovada." },
+  { marca:"Frebo Pet", logo:"logos/frebo-pet.webp", nota:0, origem:"Mensagem no WhatsApp", texto:"Ficou otimoooo. Muito obrigadaaaa. Você é maravilhosaaa." },
+  { marca:"Herédia", logo:"logos/heredia.webp", nota:0, origem:"Mensagem por e-mail", texto:"Aprovados! Ficam ótimo, arrasou!" }
+];
+
+// PLANOS (destaque:true deixa o card escuro com o selo "mais pedido")
+const PLANOS = [
+  { nome:"Básico",        para:"Para testar formato",
+    itens:["1 vídeo (20-60s)","3 fotos UGC","Roteiro estratégico","Gravação em 4K","Edição criativa","3 meses de uso para ads"] },
+  { nome:"Intermediário", para:"Variedade de ganchos para testar", destaque:true,
+    itens:["3 vídeos (20-60s)","3 fotos UGC","Roteiro estratégico","Gravação em 4K","Edição criativa","6 meses de uso para ads"] },
+  { nome:"Avançado",      para:"Volume para escalar campanhas",
+    itens:["5 vídeos (20-60s)","5 fotos UGC","Roteiro estratégico","Gravação em 4K","Edição criativa","6 meses de uso para ads"] }
+];
+
+// AVULSOS
+const AVULSOS = ["Vídeo (20-60s) + 3 meses de ads", "Foto UGC", "Gancho extra por vídeo", "Post collab no meu perfil"];
+
+// IDIOMAS: cada linha é "texto em português": ["inglês", "espanhol"].
+// Mudou um texto do site? Mude também aqui, igualzinho, para a tradução continuar funcionando.
+// Texto sem tradução aparece em português. Link direto: site?lang=en ou site?lang=es
+const TRADUCOES = {
+  "Oi, Caroline! Vi o seu portfólio e quero um orçamento para a minha marca.": ["Hi, Caroline! I saw your portfolio and I’d like a quote for my brand.", "¡Hola, Caroline! Vi tu portafolio y quiero un presupuesto para mi marca."],
+  "Oi, Caroline! Vi o seu portfólio e quero montar um pacote sob medida para a minha marca.": ["Hi, Caroline! I saw your portfolio and I’d like to build a custom package for my brand.", "¡Hola, Caroline! Vi tu portafolio y quiero armar un paquete a medida para mi marca."],
+  "Caroline Martí | Portfólio UGC": ["Caroline Martí · UGC Portfolio", "Caroline Martí · Portafolio UGC"],
+  "Pular para o conteúdo": ["Skip to content", "Saltar al contenido"],
+  "Trabalhos": ["Work", "Trabajos"],
+  "Resultados": ["Results", "Resultados"],
+  "Mídia kit": ["Media kit", "Media kit"],
+  "Serviços": ["Services", "Servicios"],
+  "Pacotes": ["Packages", "Paquetes"],
+  "Pedir orçamento": ["Get a quote", "Pedir presupuesto"],
+  "UGC creator": ["UGC creator", "Creadora UGC"],
+  "Jundiaí, SP · Atendo todo o Brasil": ["Jundiaí, Brazil · Working with brands nationwide", "Jundiaí, Brasil · Trabajo con marcas de todo el país"],
+  "Conteúdo de vida real que faz": ["Real-life content that makes", "Contenido de la vida real que hace"],
+  "sua marca vender.": ["your brand sell.", "vender a tu marca."],
+  "Roteiro, gravação e edição de vídeos e fotos para orgânico e anúncios. Beleza, casa, pet e bem-estar, com 8 anos de marketing digital por trás de cada gancho.": ["Scripting, filming and editing of videos and photos for organic and ads. Beauty, home, pets and wellness, with 8 years of digital marketing behind every hook.", "Guion, grabación y edición de videos y fotos para orgánico y anuncios. Belleza, hogar, mascotas y bienestar, con 8 años de marketing digital detrás de cada gancho."],
+  "Quero um orçamento": ["I want a quote", "Quiero un presupuesto"],
+  "Ver mídia kit": ["See media kit", "Ver media kit"],
+  "Respondo em até 24h · entrega em até 5 dias úteis": ["I reply within 24h · delivery within 5 business days", "Respondo en 24 h · entrega en hasta 5 días hábiles"],
+  "views no TikTok em 30 dias": ["TikTok views in 30 days", "vistas en TikTok en 30 días"],
+  "L’Oréal Paris · abr/26": ["L’Oréal Paris · Apr 2026", "L’Oréal Paris · abr. 2026"],
+  "+100 marcas já confiaram": ["Trusted by 100+ brands", "+100 marcas ya confiaron"],
+  "casa": ["home", "hogar"],
+  "pet": ["pets", "mascotas"],
+  "bem-estar": ["wellness", "bienestar"],
+  "viagem": ["travel", "viajes"],
+  "tec": ["tech", "tecnología"],
+  "gastronomia": ["food", "gastronomía"],
+  "O que eu crio": ["What I create", "Lo que creo"],
+  "Meus": ["My", "Mis"],
+  "destaques": ["highlights", "destacados"],
+  "Conteúdo pensado para reter nos 3 primeiros segundos e converter no final.": ["Content designed to hook in the first 3 seconds and convert at the end.", "Contenido pensado para retener en los 3 primeros segundos y convertir al final."],
+  "Destaques": ["Highlights", "Destacados"],
+  "Beleza": ["Beauty", "Belleza"],
+  "Casa": ["Home", "Hogar"],
+  "Pet": ["Pets", "Mascotas"],
+  "Bem-estar": ["Wellness", "Bienestar"],
+  "Viagem & gastronomia": ["Travel & food", "Viajes y gastronomía"],
+  "TikTok · abril/26": ["TikTok · April 2026", "TikTok · abril de 2026"],
+  "visualizações em menos de 30 dias": ["views in under 30 days", "visualizaciones en menos de 30 días"],
+  "A estratégia foi:": ["The strategy:", "La estrategia fue:"],
+  "Mostrar problema x solução com protetor solar + base": ["Show problem vs. solution with sunscreen + foundation", "Mostrar problema vs. solución con protector solar + base"],
+  "Reter nos 3 primeiros segundos": ["Hook in the first 3 seconds", "Retener en los 3 primeros segundos"],
+  "Converter no final": ["Convert at the end", "Convertir al final"],
+  "Assistir no TikTok ↗": ["Watch on TikTok ↗", "Ver en TikTok ↗"],
+  "views no perfil da marca": ["views on the brand’s profile", "vistas en el perfil de la marca"],
+  "views no meu perfil": ["views on my profile", "vistas en mi perfil"],
+  "O mesmo vídeo performou no orgânico e na página oficial.": ["The same video performed both organically and on the official page.", "El mismo video funcionó en orgánico y en la página oficial."],
+  "Nicho": ["Niche", "Nicho"],
+  "Beleza &": ["Beauty &", "Belleza y"],
+  "Moda": ["Fashion", "Moda"],
+  "Problema x Solução": ["Problem vs. Solution", "Problema vs. Solución"],
+  "Case em destaque": ["Featured case", "Caso destacado"],
+  "L’Oréal Paris · Problema x Solução": ["L’Oréal Paris · Problem vs. Solution", "L’Oréal Paris · Problema vs. Solución"],
+  "Educativo": ["Educational", "Educativo"],
+  "Demonstração": ["Demo", "Demostración"],
+  "Review": ["Review", "Reseña"],
+  "Semijóias": ["Jewelry", "Joyería"],
+  "How to use": ["How to use", "Cómo usar"],
+  "Depoimento": ["Testimonial", "Testimonio"],
+  "Casa &": ["Home &", "Hogar y"],
+  "rotina": ["routine", "rutina"],
+  "Produtos de limpeza, lavanderia, decoração e apps mostrados no meio da rotina real, na minha casa.": ["Cleaning, laundry, home decor and apps, shown in the middle of a real routine, in my own home.", "Productos de limpieza, lavandería, decoración y apps mostrados en medio de una rutina real, en mi casa."],
+  "Tutorial passo a passo": ["Step-by-step tutorial", "Tutorial paso a paso"],
+  "Antes e depois": ["Before and after", "Antes y después"],
+  "Já gravei para OMO, Comfort, Colormaq, Sam’s Club e Méliuz.": ["I’ve filmed for OMO, Comfort, Colormaq, Sam’s Club and Méliuz.", "Ya grabé para OMO, Comfort, Colormaq, Sam’s Club y Méliuz."],
+  "Panelas Brinox": ["Brinox cookware", "Ollas Brinox"],
+  "Receita na air fryer": ["Air fryer recipe", "Receta en air fryer"],
+  "Bebedouro": ["Water dispenser", "Dispensador de agua"],
+  "Data comemorativa": ["Seasonal", "Fecha especial"],
+  "Pãozinho de Halloween": ["Halloween bread rolls", "Pancitos de Halloween"],
+  "Lava roupas": ["Laundry detergent", "Detergente para ropa"],
+  "Pet, com a minha": ["Pets, with my", "Mascotas, con mi"],
+  "co-estrela": ["co-star", "coestrella"],
+  "Produtos testados de verdade por uma border collie cheia de energia.": ["Products truly tested by a border collie full of energy.", "Productos probados de verdad por una border collie llena de energía."],
+  "mordedores · alimentação": ["chews · food", "mordedores · alimentación"],
+  "acessórios · higiene": ["accessories · hygiene", "accesorios · higiene"],
+  "Alimentação": ["Pet food", "Alimentación"],
+  "Banheiro pet": ["Pet potty", "Baño para mascotas"],
+  "Petisco para remédio": ["Pill treats", "Premio para dar medicinas"],
+  "Mordedores naturais": ["Natural chews", "Mordedores naturales"],
+  "Bebedouro pet": ["Pet water fountain", "Bebedero para mascotas"],
+  "Saúde &": ["Health &", "Salud y"],
+  "Sou fisioterapeuta de formação. Falo de saúde com": ["I’m a trained physical therapist. I talk about health with", "Soy fisioterapeuta de formación. Hablo de salud con"],
+  "responsabilidade": ["responsibility", "responsabilidad"],
+  ", sem promessa milagrosa.": [", no miracle promises.", ", sin promesas milagrosas."],
+  "Formatos que mais funcionam aqui:": ["Formats that work best here:", "Formatos que mejor funcionan aquí:"],
+  "Educativo · Storytelling · Testemunhal": ["Educational · Storytelling · Testimonial", "Educativo · Storytelling · Testimonial"],
+  "Rotina": ["Routine", "Rutina"],
+  "Gummy · 3 momentos": ["Gummy · 3 moments", "Gummy · 3 momentos"],
+  "Esquete": ["Skit", "Sketch"],
+  "Gummy · na bolsa": ["Gummy · in my bag", "Gummy · en el bolso"],
+  "Cartão Saúde": ["Health card", "Tarjeta de salud"],
+  "Suplemento": ["Supplement", "Suplemento"],
+  "Experiência": ["Experience", "Experiencia"],
+  "Clínica estética": ["Aesthetic clinic", "Clínica estética"],
+  "Teste alergia alimentar": ["Food allergy test", "Test de alergia alimentaria"],
+  "Viagem &": ["Travel &", "Viajes y"],
+  "Agência de viagem": ["Travel agency", "Agencia de viajes"],
+  "Hotel Ceará": ["Hotel in Ceará", "Hotel en Ceará"],
+  "Hotel Miami": ["Hotel in Miami", "Hotel en Miami"],
+  "Restaurante": ["Restaurant", "Restaurante"],
+  "Gelateria": ["Gelato shop", "Heladería"],
+  "Para feed, e-commerce e materiais de marca": ["For feeds, e-commerce and brand materials", "Para feed, e-commerce y materiales de marca"],
+  "Fotos que": ["Photos that", "Fotos que"],
+  "vendem": ["sell", "venden"],
+  "Sobre mim": ["About me", "Sobre mí"],
+  "Fisioterapeuta de formação,": ["Physical therapist by training,", "Fisioterapeuta de formación,"],
+  "marketeira": ["marketer", "marketera"],
+  "há 8 anos, criadora por escolha.": ["for 8 years, creator by choice.", "desde hace 8 años, creadora por elección."],
+  "Sou mulher 35+, vivo uma rotina real de treino, corrida, casa e muito tempo com minha border collie. Já morei em Barcelona e Fortaleza e viajei por mais de 10 países. Junto estratégia e estética: meu conteúdo é bonito, mas é pensado pra converter.": ["I’m a 35+ woman living a real routine of workouts, running, home life and lots of time with my border collie. I’ve lived in Barcelona and Fortaleza and traveled to more than 10 countries. I bring strategy and aesthetics together: my content is beautiful, but it’s built to convert.", "Soy una mujer 35+ con una rutina real de entrenamiento, running, casa y mucho tiempo con mi border collie. Viví en Barcelona y Fortaleza y viajé por más de 10 países. Uno estrategia y estética: mi contenido es lindo, pero está pensado para convertir."],
+  "gravação e edição inclusas": ["filming and editing included", "grabación y edición incluidas"],
+  "Roteiro estratégico": ["Strategic script", "Guion estratégico"],
+  "foco em retenção e venda": ["focused on retention and sales", "con foco en retención y venta"],
+  "Pronto para ads": ["Ad-ready", "Listo para ads"],
+  "2 revisões por vídeo": ["2 revisions per video", "2 revisiones por video"],
+  "inclusas": ["included", "incluidas"],
+  "Meus números e": ["My numbers and", "Mis números y"],
+  "quem me assiste": ["who watches me", "quién me ve"],
+  "vídeos entregues": ["videos delivered", "videos entregados"],
+  "marcas atendidas": ["brands served", "marcas atendidas"],
+  "views somadas": ["total views", "vistas en total"],
+  "de marketing digital": ["in digital marketing", "de marketing digital"],
+  "seguidores, +1.727 em 30 dias": ["followers, +1,727 in 30 days", "seguidores, +1.727 en 30 días"],
+  "visualizações em 30 dias": ["views in 30 days", "visualizaciones en 30 días"],
+  "visualizadores em 30 dias": ["viewers in 30 days", "espectadores en 30 días"],
+  "do público são mulheres": ["of my audience are women", "del público son mujeres"],
+  "têm de 35 a 54 anos": ["are aged 35 to 54", "tienen de 35 a 54 años"],
+  "do público está no Brasil": ["of my audience is in Brazil", "del público está en Brasil"],
+  "Insights de 27 de novembro a 26 de dezembro de 2026": ["Insights from November 27 to December 26, 2026", "Estadísticas del 27 de noviembre al 26 de diciembre de 2026"],
+  "seguidores": ["followers", "seguidores"],
+  "visualizações em 28 dias": ["views in 28 days", "visualizaciones en 28 días"],
+  "espectadores em 28 dias": ["viewers in 28 days", "espectadores en 28 días"],
+  "dos espectadores são mulheres": ["of viewers are women", "de los espectadores son mujeres"],
+  "curtidas no perfil": ["profile likes", "me gusta en el perfil"],
+  "de views no vídeo mais visto": ["views on my most watched video", "de vistas en el video más visto"],
+  "Análise de 28 de novembro a 25 de dezembro de 2026": ["Analytics from November 28 to December 25, 2026", "Análisis del 28 de noviembre al 25 de diciembre de 2026"],
+  "Depoimentos": ["Testimonials", "Testimonios"],
+  "O que as marcas": ["What brands", "Lo que las marcas"],
+  "dizem": ["say", "dicen"],
+  "Gostaríamos de agradecer pelo seu empenho em nossa campanha. Sua parceria e autenticidade fizeram toda a diferença no conteúdo. Obrigada por fazer parte dessa jornada com a gente!": ["We would like to thank you for your dedication to our campaign. Your partnership and authenticity made all the difference in the content. Thank you for being part of this journey with us!", "Queremos agradecerte por tu dedicación en nuestra campaña. Tu colaboración y autenticidad hicieron toda la diferencia en el contenido. ¡Gracias por ser parte de este camino con nosotros!"],
+  "Avaliação da marca": ["Brand review", "Reseña de la marca"],
+  "Ficou muitoooo bommm! Era isso que eu precisava, bem mais natural, ficou muito bacana. Aprovado!": ["It turned out sooo good! This is what I needed, much more natural, really nice. Approved!", "¡Quedó muuuy bien! Era lo que necesitaba, mucho más natural, quedó genial. ¡Aprobado!"],
+  "Mensagem no WhatsApp": ["WhatsApp message", "Mensaje de WhatsApp"],
+  "Conteúdo super bem feito! Adoramos tê-la conosco!": ["Super well-made content! We loved having you with us!", "¡Contenido súper bien hecho! ¡Nos encantó tenerte con nosotros!"],
+  "Ficou perfeeeito, Carol! Ameeeii": ["It’s perfeeect, Carol! I looove it", "¡Quedó perfeeecto, Carol! Me encantóóó"],
+  "Trabalho impecável! Você foi muito criativa! Encantada!!": ["Flawless work! You were so creative! Delighted!!", "¡Trabajo impecable! ¡Fuiste muy creativa! ¡¡Encantada!!"],
+  "Os conteúdos foram entregue dentro do prazo e de ótima qualidade, super aprovada.": ["The content was delivered on time and in great quality, highly approved.", "Los contenidos se entregaron a tiempo y con excelente calidad, súper aprobada."],
+  "Ficou otimoooo. Muito obrigadaaaa. Você é maravilhosaaa.": ["It turned out greaaat. Thank you so muuuch. You’re wonderfuuul.", "Quedó geniaaal. Muchas graciaaas. Eres maravillosaaa."],
+  "Aprovados! Ficam ótimo, arrasou!": ["Approved! They look great, you nailed it!", "¡Aprobados! Quedan geniales, ¡la rompiste!"],
+  "Mensagem por e-mail": ["Email message", "Mensaje por correo"],
+  "O que eu posso": ["What I can", "Lo que puedo"],
+  "criar": ["create", "crear"],
+  "para a sua marca": ["for your brand", "para tu marca"],
+  "Criativos para anúncios": ["Ad creatives", "Creativos para anuncios"],
+  "Vídeos pensados para anunciar: gancho forte nos 3 primeiros segundos e conversão no final.": ["Videos made for ads: a strong hook in the first 3 seconds and conversion at the end.", "Videos pensados para anunciar: gancho fuerte en los 3 primeros segundos y conversión al final."],
+  "Pinterest e YouTube": ["Pinterest and YouTube", "Pinterest y YouTube"],
+  "Quero esse": ["I want this", "Quiero este"],
+  "UGC para e-commerce": ["UGC for e-commerce", "UGC para e-commerce"],
+  "Seu produto em uso real, para a pessoa se ver usando e comprar na sua loja.": ["Your product in real use, so people can picture themselves using it and buy from your store.", "Tu producto en uso real, para que la persona se imagine usándolo y compre en tu tienda."],
+  "Publi no meu perfil": ["Sponsored post on my profile", "Publi en mi perfil"],
+  "Sua marca no meu Instagram e no meu TikTok, para quem já me acompanha.": ["Your brand on my Instagram and TikTok, for the people who already follow me.", "Tu marca en mi Instagram y mi TikTok, para quienes ya me siguen."],
+  "Fotos UGC": ["UGC photos", "Fotos UGC"],
+  "Fotos do produto na rotina, para o site, as redes e os anúncios.": ["Photos of your product in everyday life, for your website, social media and ads.", "Fotos del producto en la rutina, para la web, las redes y los anuncios."],
+  "Produto em uso": ["Product in use", "Producto en uso"],
+  "Detalhes e textura": ["Details and texture", "Detalles y textura"],
+  "Pet, com a Chloe": ["Pets, with Chloe", "Mascotas, con Chloe"],
+  "Como funciona": ["How it works", "Cómo funciona"],
+  "Alinhamos tom, formato, referências e o que a marca precisa comunicar.": ["We align on tone, format, references and what the brand needs to communicate.", "Alineamos tono, formato, referencias y lo que la marca necesita comunicar."],
+  "Produção": ["Production", "Producción"],
+  "Crio o roteiro, gravo e edito. Tudo em até 5 dias úteis após aprovação.": ["I write the script, film and edit. All within 5 business days after approval.", "Creo el guion, grabo y edito. Todo en hasta 5 días hábiles tras la aprobación."],
+  "Entrega": ["Delivery", "Entrega"],
+  "Vídeo editado em alta qualidade, pronto pro orgânico e pra ads.": ["High-quality edited video, ready for organic and ads.", "Video editado en alta calidad, listo para orgánico y ads."],
+  "Básico": ["Basic", "Básico"],
+  "Para testar formato": ["To test a format", "Para probar formato"],
+  "1 vídeo (20-60s)": ["1 video (20-60s)", "1 video (20-60 s)"],
+  "3 vídeos (20-60s)": ["3 videos (20-60s)", "3 videos (20-60 s)"],
+  "5 vídeos (20-60s)": ["5 videos (20-60s)", "5 videos (20-60 s)"],
+  "3 fotos UGC": ["3 UGC photos", "3 fotos UGC"],
+  "5 fotos UGC": ["5 UGC photos", "5 fotos UGC"],
+  "Gravação em 4K": ["4K filming", "Grabación en 4K"],
+  "Edição criativa": ["Creative editing", "Edición creativa"],
+  "3 meses de uso para ads": ["3 months of ad usage", "3 meses de uso para ads"],
+  "6 meses de uso para ads": ["6 months of ad usage", "6 meses de uso para ads"],
+  "Quero o Básico": ["I want Basic", "Quiero el Básico"],
+  "mais pedido": ["most popular", "más pedido"],
+  "Intermediário": ["Standard", "Intermedio"],
+  "Variedade de ganchos para testar": ["A variety of hooks to test", "Variedad de ganchos para probar"],
+  "Quero o Intermediário": ["I want Standard", "Quiero el Intermedio"],
+  "Avançado": ["Advanced", "Avanzado"],
+  "Volume para escalar campanhas": ["Volume to scale campaigns", "Volumen para escalar campañas"],
+  "Quero o Avançado": ["I want Advanced", "Quiero el Avanzado"],
+  "Avulsos": ["Add-ons and singles", "Por separado"],
+  "Vídeo (20-60s) + 3 meses de ads": ["Video (20-60s) + 3 months of ads", "Video (20-60 s) + 3 meses de ads"],
+  "Foto UGC": ["UGC photo", "Foto UGC"],
+  "Gancho extra por vídeo": ["Extra hook per video", "Gancho extra por video"],
+  "Post collab no meu perfil": ["Collab post on my profile", "Post collab en mi perfil"],
+  "Pacote sob medida": ["Custom package", "Paquete a medida"],
+  "Precisa de recorrência mensal, mais fotos ou outro formato? Monto um pacote para a sua marca.": ["Need monthly content, more photos or another format? I’ll put together a package for your brand.", "¿Necesitas contenido mensual, más fotos u otro formato? Armo un paquete para tu marca."],
+  "Montar meu pacote": ["Build my package", "Armar mi paquete"],
+  "Frete e envio dos produtos por conta da marca.": ["Product shipping is covered by the brand.", "El envío de los productos corre por cuenta de la marca."],
+  "Contato": ["Contact", "Contacto"],
+  "Vamos criar": ["Let’s create", "¿Creamos"],
+  "juntos?": ["together?", "juntos?"],
+  "Me conta sobre o produto e eu te mando uma ideia de roteiro junto com o orçamento.": ["Tell me about the product and I’ll send you a script idea along with the quote.", "Cuéntame sobre el producto y te envío una idea de guion junto con el presupuesto."],
+  "Chamar no WhatsApp": ["Message me on WhatsApp", "Escríbeme por WhatsApp"],
+  "E-mail": ["Email", "Correo"],
+  "Seu nome": ["Your name", "Tu nombre"],
+  "Seu e-mail": ["Your email", "Tu correo"],
+  "Mensagem": ["Message", "Mensaje"],
+  "Enviar mensagem →": ["Send message →", "Enviar mensaje →"],
+  "Mensagem enviada!": ["Message sent!", "¡Mensaje enviado!"],
+  "Em quanto tempo fica pronto?": ["How long does it take?", "¿En cuánto tiempo está listo?"],
+  "Em até 5 dias úteis após aprovação.": ["Up to 5 business days after approval.", "En hasta 5 días hábiles tras la aprobación."],
+  "Por quanto tempo posso usar em ads?": ["How long can I use it in ads?", "¿Por cuánto tiempo puedo usarlo en ads?"],
+  "3 meses no pacote Básico e 6 meses no Intermediário e no Avançado.": ["3 months with Basic, 6 months with Standard and Advanced.", "3 meses en el paquete Básico y 6 meses en el Intermedio y el Avanzado."],
+  "Quem paga o envio do produto?": ["Who pays for product shipping?", "¿Quién paga el envío del producto?"],
+  "O frete e o envio ficam por conta da marca.": ["Shipping is covered by the brand.", "El envío corre por cuenta de la marca."],
+  "Caroline Martí · UGC creator · Jundiaí, SP · @carolinemarti.l": ["Caroline Martí · UGC creator · Jundiaí, Brazil · @carolinemarti.l", "Caroline Martí · Creadora UGC · Jundiaí, Brasil · @carolinemarti.l"],
+  "Tabela e pacotes": ["Rates and packages", "Tarifas y paquetes"],
+  "Quer receber a minha": ["Want to get my", "¿Quieres recibir mis"],
+  "tabela?": ["rates?", "tarifas?"],
+  "Me conta quem é você e eu te mando os valores e as opções de pacotes pelo WhatsApp.": ["Tell me who you are and I’ll send you prices and package options on WhatsApp.", "Cuéntame quién eres y te envío los valores y las opciones de paquetes por WhatsApp."],
+  "Nome da marca": ["Brand name", "Nombre de la marca"],
+  "Seu WhatsApp, com DDD": ["Your WhatsApp, with country code", "Tu WhatsApp, con código de país"],
+  "Quero receber": ["Send me the rates", "Quiero recibirlas"],
+  "Pedido enviado!": ["Request sent!", "¡Solicitud enviada!"],
+  "Caroline Martí, início": ["Caroline Martí, home", "Caroline Martí, inicio"],
+  "Menu principal": ["Main menu", "Menú principal"],
+  "Idioma": ["Language", "Idioma"],
+  "Abrir menu": ["Open menu", "Abrir menú"],
+  "Fechar menu": ["Close menu", "Cerrar menú"],
+  "Caroline Martí sorrindo na sala de casa": ["Caroline Martí smiling in her living room", "Caroline Martí sonriendo en la sala de su casa"],
+  "Nichos que eu atendo": ["Niches I work with", "Nichos que atiendo"],
+  "Nichos": ["Niches", "Nichos"],
+  "carrossel": ["carousel", "carrusel"],
+  "Destaque anterior": ["Previous highlight", "Destacado anterior"],
+  "Próximo destaque": ["Next highlight", "Siguiente destacado"],
+  "Vídeos anteriores": ["Previous videos", "Videos anteriores"],
+  "Mais vídeos": ["More videos", "Más videos"],
+  "Depoimentos anteriores": ["Previous testimonials", "Testimonios anteriores"],
+  "Mais depoimentos": ["More testimonials", "Más testimonios"],
+  "Chloe, a border collie da Caroline, de lacinho azul": ["Chloe, Caroline’s border collie, wearing a blue bow", "Chloe, la border collie de Caroline, con un lacito azul"],
+  "Caroline segurando a embalagem de OMO Ciclo Rápido": ["Caroline holding a bottle of OMO Ciclo Rápido", "Caroline sosteniendo el envase de OMO Ciclo Rápido"],
+  "Border collie ao lado do banho a seco Bubble Dry": ["Border collie next to Bubble Dry waterless shampoo", "Border collie junto al baño en seco Bubble Dry"],
+  "Caroline com a água micelar L’Oréal Paris ao lado do rosto": ["Caroline holding L’Oréal Paris micellar water next to her face", "Caroline con el agua micelar L’Oréal Paris junto al rostro"],
+  "Sorvete na casquinha com biscoito, em primeiro plano": ["Close-up of an ice cream cone with a cookie", "Helado en cono con galleta, en primer plano"],
+  "Caroline mostrando um par de tênis bege": ["Caroline showing a pair of beige sneakers", "Caroline mostrando un par de zapatillas beige"],
+  "Close de lábios com aplicação de gloss": ["Close-up of lips with gloss being applied", "Primer plano de labios con aplicación de gloss"],
+  "Caroline durante uma limpeza de pele": ["Caroline during a facial", "Caroline durante una limpieza facial"],
+  "Border collie na grama com petiscos Crock Snack e MedSnack": ["Border collie on the grass with Crock Snack and MedSnack treats", "Border collie en el césped con premios Crock Snack y MedSnack"],
+  "Caroline ao ar livre com a border collie Chloe": ["Caroline outdoors with Chloe, her border collie", "Caroline al aire libre con la border collie Chloe"],
+  "Conta sobre a marca e o produto": ["Tell me about the brand and the product", "Cuéntame sobre la marca y el producto"],
+  "Fechar": ["Close", "Cerrar"],
+  "Fechar vídeo": ["Close video", "Cerrar video"],
+  "Vídeo": ["Video", "Video"],
+  "Este vídeo toca aqui quando o portfólio estiver no ar.": ["This video will play here once the portfolio is live.", "Este video se reproduce aquí cuando el portafolio esté en línea."],
+  "Não consegui carregar este vídeo agora.": ["I couldn’t load this video right now.", "No pude cargar este video ahora."],
+  "Me conta seu nome, por favor.": ["Please tell me your name.", "Dime tu nombre, por favor."],
+  "Confere o e-mail? Parece que falta alguma coisa.": ["Could you check the email? Something seems to be missing.", "¿Revisas el correo? Parece que falta algo."],
+  "Escreve uma mensagem rapidinha pra mim.": ["Write me a quick message.", "Escríbeme un mensaje cortito."],
+  "Qual é o nome da marca?": ["What’s the brand name?", "¿Cuál es el nombre de la marca?"],
+  "Confere o WhatsApp? Preciso do número com DDD.": ["Could you check the WhatsApp number? I need the country code too.", "¿Revisas el WhatsApp? Necesito el número con código de país."],
+  "Enviando...": ["Sending...", "Enviando..."],
+  "Não consegui enviar agora. Tenta de novo ou": ["I couldn’t send it right now. Try again or", "No pude enviarlo ahora. Inténtalo de nuevo o"],
+  "me chama no WhatsApp": ["message me on WhatsApp", "escríbeme por WhatsApp"],
+  "Oi, Caroline! Vi o seu portfólio e quero saber mais sobre criativos para anúncios.": ["Hi, Caroline! I saw your portfolio and I’d like to know more about ad creatives.", "¡Hola, Caroline! Vi tu portafolio y quiero saber más sobre creativos para anuncios."],
+  "Oi, Caroline! Vi o seu portfólio e quero saber mais sobre UGC para e-commerce.": ["Hi, Caroline! I saw your portfolio and I’d like to know more about UGC for e-commerce.", "¡Hola, Caroline! Vi tu portafolio y quiero saber más sobre UGC para e-commerce."],
+  "Oi, Caroline! Vi o seu portfólio e quero saber mais sobre publi no seu perfil.": ["Hi, Caroline! I saw your portfolio and I’d like to know more about a sponsored post on your profile.", "¡Hola, Caroline! Vi tu portafolio y quiero saber más sobre una publi en tu perfil."],
+  "Oi, Caroline! Vi o seu portfólio e quero saber mais sobre fotos UGC.": ["Hi, Caroline! I saw your portfolio and I’d like to know more about UGC photos.", "¡Hola, Caroline! Vi tu portafolio y quiero saber más sobre fotos UGC."],
+  "Caroline Martí, UGC creator em Jundiaí (SP). Roteiro, gravação e edição de vídeos e fotos para orgânico e anúncios: beleza, casa, pet e bem-estar.": ["Caroline Martí, UGC creator based in Jundiaí, Brazil. Scripting, filming and editing of videos and photos for organic and ads: beauty, home, pets and wellness.", "Caroline Martí, creadora UGC en Jundiaí, Brasil. Guion, grabación y edición de videos y fotos para orgánico y anuncios: belleza, hogar, mascotas y bienestar."]
+};
+
+/* ============================================================
+   FUNCIONAMENTO (não precisa mexer)
+   ============================================================ */
+(function () {
+  "use strict";
+  const menosMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = (s) => document.querySelector(s);
+  const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[c]));
+  const WHATS = "https://wa.me/5511943695696";
+
+  // idiomas: guarda o texto em português de cada pedacinho da página e mostra a tradução
+  const LINGUAS = ["pt", "en", "es"], ATRIBUTOS = ["aria-label", "alt", "placeholder", "aria-roledescription"];
+  let idioma = "pt";
+  const MODELOS = [
+    [/^Assistir: (.+), (.+)$/, ["Watch: $1, $2", "Ver: $1, $2"]],
+    [/^Assistir ao vídeo (.+)$/, ["Watch the $1 video", "Ver el video de $1"]],
+    [/^Capa do vídeo (.+)$/, ["$1 video cover", "Portada del video $1"]],
+    [/^Capa do case (.+)$/, ["$1 case cover", "Portada del caso $1"]],
+    [/^Quero esse: (.+)$/, ["I want this: $1", "Quiero este: $1"]],
+    [/^Nota (\d) de 5$/, ["Rated $1 out of 5", "Nota $1 de 5"]],
+    [/^\((\d+) vídeos\)$/, ["($1 videos)", "($1 videos)"]],
+    [/^Obrigada, (.+)! Respondo em até 24h no e-mail (.+)\.$/, ["Thank you, $1! I’ll reply within 24h at $2.", "¡Gracias, $1! Te respondo en 24 h a $2."]],
+    [/^Obrigada, (.+)! Te mando a tabela no WhatsApp em até 24h\.$/, ["Thank you, $1! I’ll send you the rates on WhatsApp within 24h.", "¡Gracias, $1! Te envío las tarifas por WhatsApp en 24 h."]],
+    [/^Oi, Caroline! Vi o seu portfólio e tenho interesse no pacote (.+) para a minha marca\.$/, ["Hi, Caroline! I saw your portfolio and I’m interested in the $1 package for my brand.", "¡Hola, Caroline! Vi tu portafolio y me interesa el paquete $1 para mi marca."]],
+    [/^Oi, Caroline! Sou (.+), da (.+)\. Quero receber a sua tabela de pacotes\.$/, ["Hi, Caroline! I’m $1, from $2. I’d like to receive your rates and packages.", "¡Hola, Caroline! Soy $1, de $2. Quiero recibir tus tarifas y paquetes."]]
+  ];
+  const T = (pt) => {
+    const l = LINGUAS.indexOf(idioma) - 1;
+    if (l < 0) return pt;
+    if (Object.hasOwn(TRADUCOES, pt)) return TRADUCOES[pt][l];
+    for (const [re, saida] of MODELOS) {
+      const m = pt.match(re);
+      if (m) return saida[l].replace(/\$(\d)/g, (_, n) => (Object.hasOwn(TRADUCOES, m[n]) ? TRADUCOES[m[n]][l] : m[n]));
+    }
+    // números: 520,9 mil vira 520.9K em inglês
+    const n = pt.match(/^(\+?\d[\d.,]*)( mil| mi|%)?$/);
+    if (n) return idioma === "en"
+      ? n[1].replace(/[.,]/g, (c) => (c === "." ? "," : ".")) + ({ " mil":"K", " mi":"M", "%":"%" }[n[2]] || "")
+      : n[1] + (n[2] === " mi" ? " M" : n[2] || "");
+    return pt;
+  };
+  const guardados = new WeakMap();
+  const troca = (dono, chave, atual, escreve) => {
+    let g = guardados.get(dono); if (!g) guardados.set(dono, g = {});
+    if (!g[chave] || g[chave].visto !== atual) g[chave] = { pt: atual };
+    const pt = g[chave].pt, limpo = pt.replace(/\s+/g, " ").trim();
+    const novo = idioma === "pt" || !limpo ? pt : pt.match(/^\s*/)[0] + T(limpo) + pt.match(/\s*$/)[0];
+    g[chave].visto = novo;
+    if (novo !== atual) escreve(novo);
+  };
+  function traduz(raiz) {
+    const passos = document.createTreeWalker(raiz, NodeFilter.SHOW_TEXT);
+    let no;
+    while ((no = passos.nextNode())) {
+      if (no.parentElement.closest("script,style,.valor,#trilhoMarcas,#idiomas")) continue;
+      const alvo = no; troca(alvo, "texto", alvo.data, (v) => { alvo.data = v; });
+    }
+    [raiz, ...raiz.querySelectorAll("*")].forEach((el) => {
+      if (el.closest("#trilhoMarcas")) return;
+      ATRIBUTOS.forEach((a) => { if (el.hasAttribute(a)) troca(el, a, el.getAttribute(a), (v) => el.setAttribute(a, v)); });
+    });
+    raiz.querySelectorAll('a[href*="wa.me"][href*="?text="]:not(.erro a)').forEach((a) => {
+      const zap = decodeURIComponent(a.getAttribute("href").split("?text=")[1]);
+      troca(a, "zap", zap, (v) => a.setAttribute("href", WHATS + "?text=" + encodeURIComponent(v)));
+    });
+  }
+  // escreve um texto em português e já mostra no idioma escolhido
+  const diz = (el, pt) => { el.textContent = pt; traduz(el); };
+
+  // logos que rolam (a lista vai duas vezes para a rolagem ser contínua)
+  (function () {
+    const li = MARCAS.map((m) => "<li>" + (m.logo
+      ? '<img src="' + esc(m.logo) + '" alt="' + esc(m.nome) + '" width="100" height="100" decoding="async">'
+      : "<span>" + esc(m.nome) + "</span>") + "</li>").join("");
+    $("#trilhoMarcas").innerHTML = "<ul>" + li + '</ul><ul aria-hidden="true">' + li + "</ul>";
+  })();
+  // faixa de nichos: estática, uma lista só
+  $("#listaFaixa").innerHTML = FAIXA.map((i) => "<li>" + esc(i) + "</li>").join("");
+
+  // abas de nicho (iguais em todas as seções, com a atual marcada)
+  document.querySelectorAll(".abas").forEach((ul) => {
+    const ativa = ul.dataset.ativa;
+    ul.innerHTML = ABAS.map((a) =>
+      '<li><a href="#' + a.alvo + '"' + (a.alvo === ativa ? ' aria-current="true"' : "") + ">" + esc(a.texto) + "</a></li>"
+    ).join("");
+  });
+
+  // vídeos por nicho
+  const tons = ["g1","g2","g3","g4","g5"];
+  document.querySelectorAll(".videos[data-nicho]").forEach((ul) => {
+    const lista = VIDEOS[ul.dataset.nicho] || [];
+    ul.innerHTML = lista.map((v, i) => {
+      const tag = v.link || v.arquivo ? "a" : "div";
+      const attrs = v.link || v.arquivo ? ' href="' + esc(v.arquivo || v.link) + '" data-capa="' + esc(v.capa) + '" aria-label="Assistir: ' + esc(v.formato + ", " + v.titulo) + '"' : "";
+      const capa = v.capa
+        ? '<div class="ph"><img src="' + esc(v.capa) + '" alt="Capa do vídeo ' + esc(v.titulo) + '" loading="lazy"></div>'
+        : '<div class="ph ' + tons[i % tons.length] + '" role="img" aria-label="Espaço para a capa do vídeo ' + esc(v.titulo) + ' (9:16)"></div>';
+      return '<li class="revela' + (i % 4 ? " atraso-" + Math.min(i % 4, 3) : "") + '"><' + tag + ' class="video"' + attrs + ">" + capa +
+        '<span class="formato">' + esc(v.formato) + '</span><span class="play" aria-hidden="true"></span>' +
+        '<span class="nome">' + esc(v.titulo) + "</span></" + tag + "></li>";
+    }).join("");
+    // quantidade de vídeos ao lado do título (conta também o case em destaque da seção)
+    const secao = ul.closest("section");
+    const total = lista.length + secao.querySelectorAll(".case-destaque").length;
+    secao.querySelector(".nicho-titulo").insertAdjacentHTML("beforeend",
+      '<span class="conta" aria-hidden="true">' + String(total).padStart(2, "0") + '</span><span class="sr"> (' + total + " vídeos)</span>");
+  });
+
+  // setas das fileiras: só aparecem quando há item escondido para o lado
+  function setasDaFileira(ul, linha, antes, depois) {
+    const nav = document.createElement("div"); nav.className = "rolagem"; nav.hidden = true;
+    nav.innerHTML = '<button class="seta" type="button" aria-label="' + antes + '">‹</button><button class="seta" type="button" aria-label="' + depois + '">›</button>';
+    linha.append(nav);
+    const [volta, vai] = nav.children;
+    const atualiza = () => {
+      const sobra = ul.scrollWidth - ul.clientWidth;
+      nav.hidden = sobra < 8;
+      volta.disabled = ul.scrollLeft < 8; vai.disabled = ul.scrollLeft > sobra - 8;
+    };
+    const anda = (d) => ul.scrollBy({ left: d * ul.clientWidth * .8, behavior: menosMovimento ? "auto" : "smooth" });
+    volta.addEventListener("click", () => anda(-1)); vai.addEventListener("click", () => anda(1));
+    ul.addEventListener("scroll", atualiza, { passive: true });
+    window.addEventListener("resize", atualiza); atualiza();
+  }
+  document.querySelectorAll(".videos[data-nicho]").forEach((ul) => {
+    const abas = ul.closest("section").querySelector(".abas");
+    const linha = document.createElement("div"); linha.className = "linha-nicho";
+    abas.replaceWith(linha); linha.append(abas);
+    setasDaFileira(ul, linha, "Vídeos anteriores", "Mais vídeos");
+  });
+
+  // destaques: a seta troca o vídeo da frente e as informações ao lado
+  const palco = $("#palco"), fichas = $("#fichas");
+  palco.innerHTML = CASES.map((c) =>
+    '<li><a class="video" data-marca="' + esc(c.marca) + '" href="' + esc(c.arquivo || c.youtube) + '" data-capa="' + esc(c.capa) + '" aria-label="Assistir ao vídeo ' + esc(c.marca) + '"><div class="ph"><img src="' + esc(c.capa) + '" alt="Capa do vídeo ' + esc(c.marca) + '"></div><span class="play" aria-hidden="true"></span></a></li>').join("");
+  fichas.innerHTML = CASES.map((c) =>
+    '<article class="ficha"><p class="onde">' + esc(c.onde) + "</p><h3>" + esc(c.marca) + '</h3><dl class="numeros">' +
+    c.numeros.map((n) => "<div><dt>" + esc(n.rotulo) + "</dt><dd>" + esc(n.valor) + "</dd></div>").join("") + "</dl>" +
+    (c.frase ? '<p class="frase">' + esc(c.frase) + "</p>" : "") +
+    (c.estrategia.length ? "<ol>" + c.estrategia.map((e) => "<li>" + esc(e) + "</li>").join("") + "</ol>" : "") +
+    (c.depoimento ? "<blockquote>“" + esc(c.depoimento) + "”</blockquote>" : "") +
+    (c.link ? '<a class="case-link" href="' + esc(c.link) + '" target="_blank" rel="noopener noreferrer">' + esc(c.textoLink) + "</a>" : "") + "</article>").join("");
+  let caseAtual = 0;
+  const mostraCase = (n) => {
+    const total = CASES.length;
+    caseAtual = (n + total) % total;
+    [...palco.children].forEach((li, i) => {
+      const d = (i - caseAtual + total) % total;
+      li.className = d === 0 ? "atual" : d === 1 ? "depois" : d === total - 1 ? "antes" : "";
+      li.firstElementChild.tabIndex = d ? -1 : 0;
+      li.setAttribute("aria-hidden", d ? "true" : "false");
+    });
+    [...fichas.children].forEach((f, i) => { f.classList.toggle("atual", i === caseAtual); f.inert = i !== caseAtual; });
+    $("#casePosicao").innerHTML = String(caseAtual + 1).padStart(2, "0") + " / " + String(total).padStart(2, "0") + '<span class="sr">: ' + esc(CASES[caseAtual].marca) + "</span>";
+  };
+  mostraCase(0);
+  if (CASES.length < 2) $("#caseAntes").parentElement.hidden = true;
+  $("#caseAntes").addEventListener("click", () => mostraCase(caseAtual - 1));
+  $("#caseDepois").addEventListener("click", () => mostraCase(caseAtual + 1));
+  // clicar no vídeo de trás traz ele para a frente; no celular, também dá para arrastar com o dedo
+  let toqueX = null, arrastou = false;
+  palco.addEventListener("touchstart", (e) => { toqueX = e.touches[0].clientX; arrastou = false; }, { passive: true });
+  palco.addEventListener("touchend", (e) => {
+    const d = e.changedTouches[0].clientX - toqueX;
+    if (Math.abs(d) > 40) { arrastou = true; mostraCase(caseAtual + (d < 0 ? 1 : -1)); setTimeout(() => { arrastou = false; }, 400); }
+  }, { passive: true });
+  palco.addEventListener("click", (e) => {
+    const li = e.target.closest("li"), i = [...palco.children].indexOf(li);
+    if (arrastou || (li && i !== caseAtual)) { e.preventDefault(); e.stopPropagation(); if (!arrastou) mostraCase(i); }
+  });
+
+  // player: o vídeo toca por cima da página, sem sair do portfólio.
+  // Com arquivo na pasta "videos", toca em qualquer lugar. Sem arquivo, usa o player do YouTube,
+  // que só funciona com o site no ar (o YouTube bloqueia arquivo aberto direto do computador).
+  const player = $("#player"), tela = player.querySelector(".player-tela");
+  const noAr = /^https?:$/.test(location.protocol) && window.self === window.top;
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href*="youtube.com/shorts/"], a[href$=".mp4"]');
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || typeof player.showModal !== "function") return;
+    e.preventDefault();
+    const nomeVideo = a.querySelector(".nome"), formatoVideo = a.querySelector(".formato");
+    const titulo = nomeVideo ? formatoVideo.textContent + " · " + nomeVideo.textContent : T("Vídeo") + " " + (a.dataset.marca || "L’Oréal Paris");
+    const url = a.getAttribute("href");
+    const img = a.querySelector("img");
+    const capa = a.dataset.capa || (img ? img.getAttribute("src") : "");
+    $("#playerTitulo").textContent = titulo;
+    let q;
+    if (/\.mp4$/.test(url)) {
+      q = document.createElement("video");
+      q.src = url; q.poster = capa; q.controls = true; q.autoplay = true; q.playsInline = true;
+      q.setAttribute("aria-label", titulo);
+    } else if (noAr) {
+      q = document.createElement("iframe");
+      q.src = "https://www.youtube-nocookie.com/embed/" + url.split("/shorts/")[1].slice(0, 11) + "?autoplay=1&playsinline=1&rel=0";
+      q.title = titulo; q.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen"; q.allowFullscreen = true;
+      q.referrerPolicy = "strict-origin-when-cross-origin";
+    } else {
+      q = document.createElement("img"); q.src = capa || "capas/case-sams-club.jpg"; q.alt = "";
+    }
+    const avisa = (texto) => {
+      const p = document.createElement("p"); p.className = "player-aviso"; diz(p, texto); tela.append(p);
+    };
+    tela.replaceChildren(q);
+    if (q.tagName === "IMG") avisa("Este vídeo toca aqui quando o portfólio estiver no ar.");
+    if (q.tagName === "VIDEO") q.addEventListener("error", () => { if (q.isConnected) avisa("Não consegui carregar este vídeo agora."); });
+    player.showModal();
+  });
+  player.querySelector(".player-fechar").addEventListener("click", () => player.close());
+  player.addEventListener("click", (e) => { if (e.target === player) player.close(); });
+  player.addEventListener("close", () => { if (!player.open) tela.replaceChildren(); });
+
+  // métricas
+  const fmt = (v, c) => v.toLocaleString({ pt:"pt-BR", en:"en-US", es:"es-ES" }[idioma], { minimumFractionDigits: c, maximumFractionDigits: c });
+  const sufixo = (s) => ({ en:{ " mi":"M", " anos":" years" }, es:{ " mi":" M", " anos":" años" } }[idioma] || {})[s] || s;
+  $("#listaMetricas").innerHTML = METRICAS.map((m, i) =>
+    '<li class="metrica revela' + (i ? " atraso-" + Math.min(i, 3) : "") + '"><span class="valor" data-valor="' + m.valor + '" data-casas="' + m.casas +
+    '" data-prefixo="' + esc(m.prefixo) + '" data-sufixo="' + esc(m.sufixo) + '">' + esc(m.prefixo) + fmt(menosMovimento ? m.valor : 0, m.casas) + esc(m.sufixo) +
+    '</span><span class="rotulo">' + esc(m.rotulo) + "</span></li>"
+  ).join("");
+  $("#listaRedes").innerHTML = REDES.map((n, i) =>
+    '<li class="rede revela' + (i ? " atraso-1" : "") + '"><div class="rede-topo"><h3>' + esc(n.nome) + '</h3><a href="' + esc(n.link) + '" target="_blank" rel="noopener noreferrer">' + esc(n.perfil) + "</a></div><dl>" +
+    n.dados.map((d) => "<div><dt>" + esc(d.rotulo) + "</dt><dd>" + esc(d.valor) + "</dd></div>").join("") +
+    "</dl><small>" + esc(n.periodo) + "</small></li>"
+  ).join("");
+
+  // depoimentos
+  $("#listaDepoimentos").innerHTML = DEPOIMENTOS.map((d) =>
+    "<li>" + (d.logo ? '<div class="marca"><img src="' + esc(d.logo) + '" alt="' + esc(d.marca) + '" loading="lazy"></div>' : '<div class="marca aspas" aria-hidden="true">“</div>') +
+    "<blockquote>" + esc(d.texto) + '</blockquote><p class="origem">' +
+    (d.nota ? '<span class="estrelas" role="img" aria-label="Nota ' + d.nota + ' de 5">' + "★".repeat(d.nota) + "</span>" : "") + esc(d.origem) + "</p></li>"
+  ).join("");
+  setasDaFileira($("#listaDepoimentos"), $(".depo-cabeca"), "Depoimentos anteriores", "Mais depoimentos");
+
+  // planos e avulsos
+  $("#listaPlanos").innerHTML = PLANOS.map((p, i) =>
+    '<li class="plano revela' + (p.destaque ? " destaque" : "") + (i ? " atraso-" + i : "") + '">' +
+    (p.destaque ? '<span class="mais-pedido">mais pedido</span>' : "") +
+    '<span class="nome-plano">' + esc(p.nome) + '</span><p class="para">' + esc(p.para) + '</p>' +
+    "<ul>" + p.itens.map((it) => "<li>" + esc(it) + "</li>").join("") + "</ul>" +
+    '<a class="btn ' + (p.destaque ? "btn-manteiga" : "btn-tinta") + '" href="' + WHATS + "?text=" + encodeURIComponent("Oi, Caroline! Vi o seu portfólio e tenho interesse no pacote " + p.nome + " para a minha marca.") + '" target="_blank" rel="noopener noreferrer">Quero o ' + esc(p.nome) + "</a></li>"
+  ).join("");
+  $("#listaAvulsos").innerHTML = AVULSOS.map((a) => "<li>" + esc(a) + "</li>").join("");
+  if (!MOSTRAR_BLACK) $("#faixaBlack").remove();
+
+  // menu
+  const topo = $("#topo"), botaoMenu = $("#botaoMenu"), menu = $("#menu");
+  const fechaMenu = () => { menu.classList.remove("aberto"); botaoMenu.setAttribute("aria-expanded", "false"); botaoMenu.setAttribute("aria-label", "Abrir menu"); traduz(botaoMenu); };
+  botaoMenu.addEventListener("click", () => {
+    const abrir = botaoMenu.getAttribute("aria-expanded") !== "true";
+    menu.classList.toggle("aberto", abrir);
+    botaoMenu.setAttribute("aria-expanded", String(abrir));
+    botaoMenu.setAttribute("aria-label", abrir ? "Fechar menu" : "Abrir menu"); traduz(botaoMenu);
+  });
+  menu.addEventListener("click", (e) => { if (e.target.closest("a")) fechaMenu(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("aberto")) { fechaMenu(); botaoMenu.focus(); } });
+  window.addEventListener("scroll", () => topo.classList.toggle("rolou", window.scrollY > 10), { passive: true });
+
+  // entrada suave e contadores
+  function contar(el) {
+    const alvo = parseFloat(el.dataset.valor), c = +el.dataset.casas, pre = el.dataset.prefixo, suf = el.dataset.sufixo;
+    const ini = performance.now(), dur = 1800; el.dataset.contou = "1";
+    (function passo(t) {
+      const p = Math.min((t - ini) / dur, 1);
+      el.textContent = pre + fmt(alvo * (1 - Math.pow(1 - p, 3)), c) + sufixo(suf);
+      if (p < 1) requestAnimationFrame(passo);
+    })(ini);
+  }
+  const revelaveis = document.querySelectorAll(".revela");
+  if (menosMovimento || !("IntersectionObserver" in window)) {
+    revelaveis.forEach((el) => el.classList.add("visivel"));
+    document.querySelectorAll(".valor[data-valor]").forEach((el) => { el.textContent = el.dataset.prefixo + fmt(parseFloat(el.dataset.valor), +el.dataset.casas) + sufixo(el.dataset.sufixo); });
+  } else {
+    const obs = new IntersectionObserver((entradas) => {
+      entradas.forEach((en) => {
+        if (!en.isIntersecting) return;
+        en.target.classList.add("visivel");
+        const n = en.target.querySelector(".valor[data-valor]");
+        if (n) contar(n);
+        obs.unobserve(en.target);
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -30px 0px" });
+    revelaveis.forEach((el) => obs.observe(el));
+  }
+
+  // formulário de contato
+  const emailValido = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  // envia para o EMAIL_FORMULARIO e devolve true só quando o serviço confirma
+  async function enviarEmail(dados) {
+    const espera = new AbortController(), relogio = setTimeout(() => espera.abort(), 20000);
+    try {
+      const resposta = await fetch("https://formsubmit.co/ajax/" + EMAIL_FORMULARIO, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ ...dados, Idioma: { pt:"Português", en:"Inglês", es:"Espanhol" }[idioma], _template: "table" }),
+        signal: espera.signal
+      });
+      const retorno = await resposta.json();
+      return resposta.ok && String(retorno.success) === "true";
+    } catch (_) { return false; } finally { clearTimeout(relogio); }
+  }
+  const form = $("#formContato");
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const nome = form.nome.value.trim(), email = form.email.value.trim(), msg = form.mensagem.value.trim(), erro = $("#erroForm");
+    if (!nome) { diz(erro, "Me conta seu nome, por favor."); form.nome.focus(); return; }
+    if (!emailValido(email)) { diz(erro, "Confere o e-mail? Parece que falta alguma coisa."); form.email.focus(); return; }
+    if (!msg) { diz(erro, "Escreve uma mensagem rapidinha pra mim."); form.mensagem.focus(); return; }
+    erro.textContent = "";
+    if (form._honey.value) return;
+    const botao = $("#botaoForm");
+    botao.disabled = true; diz(botao, "Enviando...");
+    const enviado = await enviarEmail({ Nome: nome, email: email, Mensagem: msg, _subject: "Portfólio: mensagem de " + nome });
+    botao.disabled = false; diz(botao, "Enviar mensagem →");
+    if (!enviado) {
+      erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(msg) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
+      traduz(erro);
+      return;
+    }
+    form.hidden = true;
+    diz($("#textoConfirmacao"), "Obrigada, " + nome.split(" ")[0] + "! Respondo em até 24h no e-mail " + email + ".");
+    const ok = $("#confirmacao"); ok.hidden = false; ok.focus();
+  });
+
+  // janelinha da tabela: só abre pelo botão flutuante
+  const janela = $("#janelaTabela"), formTab = $("#formTabela"), okTab = $("#okTabela"), botaoTab = $("#botaoTabela");
+  botaoTab.addEventListener("click", () => { formTab.hidden = false; okTab.hidden = true; $("#erroTabela").textContent = ""; janela.showModal(); formTab.nome.focus(); });
+  janela.querySelector(".janela-fechar").addEventListener("click", () => janela.close());
+  janela.addEventListener("click", (e) => { if (e.target === janela) janela.close(); });
+  formTab.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const nome = formTab.nome.value.trim(), marca = formTab.marca.value.trim(), zap = formTab.whatsapp.value.trim(), erro = $("#erroTabela");
+    if (!nome) { diz(erro, "Me conta seu nome, por favor."); formTab.nome.focus(); return; }
+    if (!marca) { diz(erro, "Qual é o nome da marca?"); formTab.marca.focus(); return; }
+    const digitos = zap.replace(/\D/g, "").length;
+    if (digitos < 10 || digitos > 15) { diz(erro, "Confere o WhatsApp? Preciso do número com DDD."); formTab.whatsapp.focus(); return; }
+    erro.textContent = "";
+    if (formTab._honey.value) return;
+    const botao = formTab.querySelector("[type=submit]");
+    botao.disabled = true; diz(botao, "Enviando...");
+    const enviado = await enviarEmail({ Pedido: "Tabela e pacotes", Nome: nome, Marca: marca, WhatsApp: zap, _subject: "Portfólio: " + marca + " quer a tabela" });
+    botao.disabled = false; diz(botao, "Quero receber");
+    if (!enviado) {
+      erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(T("Oi, Caroline! Sou " + nome + ", da " + marca + ". Quero receber a sua tabela de pacotes.")) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
+      traduz(erro);
+      return;
+    }
+    formTab.reset(); formTab.hidden = true;
+    diz($("#textoTabela"), "Obrigada, " + nome.split(" ")[0] + "! Te mando a tabela no WhatsApp em até 24h.");
+    okTab.hidden = false; okTab.focus();
+  });
+  // no celular, o botão some no contato para não cobrir o formulário
+  if ("IntersectionObserver" in window) new IntersectionObserver((v) => botaoTab.classList.toggle("recolhido", v[0].isIntersecting), { rootMargin: "0px 0px -30% 0px" }).observe($("#contato"));
+
+  $("#ano").textContent = new Date().getFullYear();
+
+  // botões PT, EN e ES: a escolha fica guardada e entra no endereço, para mandar o link já no idioma
+  const descricao = document.querySelector('meta[name="description"]');
+  const tituloPt = document.title, descricaoPt = descricao.content;
+  function mudaIdioma(novo, guarda) {
+    idioma = LINGUAS.includes(novo) ? novo : "pt";
+    document.documentElement.lang = { pt:"pt-BR", en:"en", es:"es" }[idioma];
+    document.title = T(tituloPt); descricao.content = T(descricaoPt);
+    traduz(document.body);
+    document.querySelectorAll('.valor[data-valor]').forEach((el) => {
+      if (el.dataset.contou || menosMovimento) el.textContent = el.dataset.prefixo + fmt(parseFloat(el.dataset.valor), +el.dataset.casas) + sufixo(el.dataset.sufixo);
+    });
+    document.querySelectorAll("#idiomas button").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.idioma === idioma)));
+    window.dispatchEvent(new Event("resize"));
+    if (!guarda) return;
+    try { localStorage.setItem("idioma", idioma); } catch (_) {}
+    try {
+      const u = new URL(location.href);
+      if (idioma === "pt") u.searchParams.delete("lang"); else u.searchParams.set("lang", idioma);
+      history.replaceState(null, "", u);
+    } catch (_) {}
+  }
+  $("#idiomas").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) mudaIdioma(b.dataset.idioma, true); });
+  let inicial = new URLSearchParams(location.search).get("lang");
+  if (!inicial) try { inicial = localStorage.getItem("idioma"); } catch (_) {}
+  if (inicial && inicial !== "pt") mudaIdioma(inicial, false);
+})();
+</script>
+</body>
+</html>
