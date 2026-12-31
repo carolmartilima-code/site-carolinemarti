@@ -1033,6 +1033,9 @@ a.video:hover .play{transform:scale(1.1)}
 // No primeiro envio, o FormSubmit manda um e-mail de ativação: clique no link dele uma única vez.
 // Depois de ativar, você pode trocar o e-mail aqui pelo código que eles enviam.
 const EMAIL_FORMULARIO = "contato@carolinemarti.com.br";
+// chave do Web3Forms (web3forms.com): manda um aviso por e-mail a cada pedido.
+// É pública de propósito; o pedido também fica salvo no painel.
+const CHAVE_WEB3FORMS = "6d2ee84b-2ae9-452f-90af-85144ab5b317";
 
 // Mostrar a faixa "Pacotes de Black"? (true ou false)
 const MOSTRAR_BLACK = false;
@@ -1829,6 +1832,22 @@ const TRADUCOES = {
 
   // formulário de contato
   const emailValido = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  // aviso por e-mail (Web3Forms). Devolve true quando o serviço confirma.
+  async function avisarEmail(dados) {
+    if (!CHAVE_WEB3FORMS) return false;
+    const espera = new AbortController(), relogio = setTimeout(() => espera.abort(), 15000);
+    try {
+      const resposta = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", "Accept": "application/json" },
+        body: JSON.stringify({ access_key: CHAVE_WEB3FORMS, from_name: "Portfólio Caroline Martí", botcheck: "", ...dados,
+          Idioma: { pt:"Português", en:"Inglês", es:"Espanhol" }[idioma] }),
+        signal: espera.signal
+      });
+      const retorno = await resposta.json();
+      return resposta.ok && retorno.success === true;
+    } catch (_) { return false; } finally { clearTimeout(relogio); }
+  }
   const form = $("#formContato");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -1841,7 +1860,12 @@ const TRADUCOES = {
     const botao = $("#botaoForm");
     botao.disabled = true; diz(botao, "Enviando...");
     // o pedido fica salvo na aba Portfólio do painel (metricas.js)
-    const enviado = window.pmLead ? await window.pmLead({ tipo: "contato", nome: nome, email: email, mensagem: msg }) : false;
+    // e manda o aviso por e-mail; basta um dos dois dar certo
+    const [salvo, avisado] = await Promise.all([
+      window.pmLead ? window.pmLead({ tipo: "contato", nome: nome, email: email, mensagem: msg }) : false,
+      avisarEmail({ subject: "Portfólio: mensagem de " + nome, Nome: nome, email: email, Mensagem: msg })
+    ]);
+    const enviado = salvo || avisado;
     botao.disabled = false; diz(botao, "Enviar mensagem →");
     if (!enviado) {
       erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(msg) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
@@ -1870,7 +1894,12 @@ const TRADUCOES = {
     const botao = formTab.querySelector("[type=submit]");
     botao.disabled = true; diz(botao, "Enviando...");
     // o pedido fica salvo na aba Portfólio do painel (metricas.js)
-    const enviado = window.pmLead ? await window.pmLead({ tipo: "tabela", nome: nome, marca: marca, whatsapp: zap }) : false;
+    // e manda o aviso por e-mail; basta um dos dois dar certo
+    const [salvo, avisado] = await Promise.all([
+      window.pmLead ? window.pmLead({ tipo: "tabela", nome: nome, marca: marca, whatsapp: zap }) : false,
+      avisarEmail({ subject: "Portfólio: " + marca + " quer a tabela", Pedido: "Tabela e pacotes", Nome: nome, Marca: marca, WhatsApp: zap })
+    ]);
+    const enviado = salvo || avisado;
     botao.disabled = false; diz(botao, "Quero receber");
     if (!enviado) {
       erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(T("Oi, Caroline! Sou " + nome + ", da " + marca + ". Quero receber a sua tabela de pacotes.")) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
