@@ -3,7 +3,8 @@
 //   - visitas (de onde vieram, celular ou computador)
 //   - cliques nos botões do WhatsApp
 //   - vídeos abertos e quanto foi assistido (25%, 50%, 75%, 100%)
-//   - leads dos formulários (window.pmLead, chamado pelo index.html)
+//   - leads dos formulários (window.pmLead, chamado pelo index.html; é o que
+//     confirma o envio do formulário: os pedidos ficam na aba Portfólio do painel)
 //   - links personalizados por marca: ?m=nome-da-marca
 // Visitantes são anônimos: só um número aleatório guardado no navegador.
 // Só conta no site no ar (carolinemarti.com.br). Para não contar as suas
@@ -59,16 +60,18 @@
     } catch (_) { return "direto"; }
   }
 
-  function chama(funcao, corpo) {
-    if (!ativo) return Promise.resolve();
+  // devolve true quando o banco confirmou. Leads gravam sempre no site no ar
+  // (mesmo com ?eu=1); os outros eventos respeitam o ?eu=1.
+  function chama(funcao, corpo, sempre) {
+    if (!(sempre ? noAr : ativo)) return Promise.resolve(false);
     try {
       return fetch(URL_BANCO + "/rest/v1/rpc/" + funcao, {
         method: "POST",
         keepalive: true,
         headers: { "Content-Type": "application/json", apikey: CHAVE, Authorization: "Bearer " + CHAVE },
         body: JSON.stringify(corpo),
-      }).catch(() => {});
-    } catch (_) { return Promise.resolve(); }
+      }).then((r) => r.ok).catch(() => false);
+    } catch (_) { return Promise.resolve(false); }
   }
 
   function evento(tipo, extra = {}) {
@@ -84,7 +87,7 @@
     p_tipo: d.tipo, p_nome: d.nome, p_marca: d.marca || null, p_whatsapp: d.whatsapp || null,
     p_email: d.email || null, p_mensagem: d.mensagem || null, p_visitante: visitante,
     p_marca_link: marca, p_idioma: idioma(),
-  });
+  }, true);
 
   // 1. visita
   evento("visita", { origem: origem() });

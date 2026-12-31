@@ -957,7 +957,7 @@ a.video:hover .play{transform:scale(1.1)}
       </div>
 
       <div class="revela atraso-1">
-        <!-- FORMULÁRIO: vai direto para o e-mail da constante EMAIL_FORMULARIO, no script. -->
+        <!-- FORMULÁRIO: o pedido fica salvo na aba Portfólio do painel (metricas.js). -->
         <form id="formContato" novalidate>
           <div class="campo"><label for="nome">Seu nome</label><input id="nome" name="nome" type="text" autocomplete="name" required></div>
           <div class="campo"><label for="email">Seu e-mail</label><input id="email" name="email" type="email" autocomplete="email" required></div>
@@ -1829,20 +1829,6 @@ const TRADUCOES = {
 
   // formulário de contato
   const emailValido = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
-  // envia para o EMAIL_FORMULARIO e devolve true só quando o serviço confirma
-  async function enviarEmail(dados) {
-    const espera = new AbortController(), relogio = setTimeout(() => espera.abort(), 20000);
-    try {
-      const resposta = await fetch("https://formsubmit.co/ajax/" + EMAIL_FORMULARIO, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", "Accept": "application/json" },
-        body: JSON.stringify({ ...dados, Idioma: { pt:"Português", en:"Inglês", es:"Espanhol" }[idioma], _template: "table" }),
-        signal: espera.signal
-      });
-      const retorno = await resposta.json();
-      return resposta.ok && String(retorno.success) === "true";
-    } catch (_) { return false; } finally { clearTimeout(relogio); }
-  }
   const form = $("#formContato");
   form.addEventListener("submit", async (e) => {
     e.preventDefault();
@@ -1854,8 +1840,8 @@ const TRADUCOES = {
     if (form._honey.value) return;
     const botao = $("#botaoForm");
     botao.disabled = true; diz(botao, "Enviando...");
-    if (window.pmLead) window.pmLead({ tipo: "contato", nome: nome, email: email, mensagem: msg });
-    const enviado = await enviarEmail({ Nome: nome, email: email, Mensagem: msg, _subject: "Portfólio: mensagem de " + nome });
+    // o pedido fica salvo na aba Portfólio do painel (metricas.js)
+    const enviado = window.pmLead ? await window.pmLead({ tipo: "contato", nome: nome, email: email, mensagem: msg }) : false;
     botao.disabled = false; diz(botao, "Enviar mensagem →");
     if (!enviado) {
       erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(msg) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
@@ -1883,8 +1869,8 @@ const TRADUCOES = {
     if (formTab._honey.value) return;
     const botao = formTab.querySelector("[type=submit]");
     botao.disabled = true; diz(botao, "Enviando...");
-    if (window.pmLead) window.pmLead({ tipo: "tabela", nome: nome, marca: marca, whatsapp: zap });
-    const enviado = await enviarEmail({ Pedido: "Tabela e pacotes", Nome: nome, Marca: marca, WhatsApp: zap, _subject: "Portfólio: " + marca + " quer a tabela" });
+    // o pedido fica salvo na aba Portfólio do painel (metricas.js)
+    const enviado = window.pmLead ? await window.pmLead({ tipo: "tabela", nome: nome, marca: marca, whatsapp: zap }) : false;
     botao.disabled = false; diz(botao, "Quero receber");
     if (!enviado) {
       erro.innerHTML = 'Não consegui enviar agora. Tenta de novo ou <a href="' + WHATS + "?text=" + encodeURIComponent(T("Oi, Caroline! Sou " + nome + ", da " + marca + ". Quero receber a sua tabela de pacotes.")) + '" target="_blank" rel="noopener noreferrer" style="color:inherit">me chama no WhatsApp</a>.';
