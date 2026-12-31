@@ -1854,6 +1854,7 @@ const TRADUCOES = {
     if (form._honey.value) return;
     const botao = $("#botaoForm");
     botao.disabled = true; diz(botao, "Enviando...");
+    if (window.pmLead) window.pmLead({ tipo: "contato", nome: nome, email: email, mensagem: msg });
     const enviado = await enviarEmail({ Nome: nome, email: email, Mensagem: msg, _subject: "Portfólio: mensagem de " + nome });
     botao.disabled = false; diz(botao, "Enviar mensagem →");
     if (!enviado) {
@@ -1882,6 +1883,7 @@ const TRADUCOES = {
     if (formTab._honey.value) return;
     const botao = formTab.querySelector("[type=submit]");
     botao.disabled = true; diz(botao, "Enviando...");
+    if (window.pmLead) window.pmLead({ tipo: "tabela", nome: nome, marca: marca, whatsapp: zap });
     const enviado = await enviarEmail({ Pedido: "Tabela e pacotes", Nome: nome, Marca: marca, WhatsApp: zap, _subject: "Portfólio: " + marca + " quer a tabela" });
     botao.disabled = false; diz(botao, "Quero receber");
     if (!enviado) {
@@ -1925,5 +1927,6 @@ const TRADUCOES = {
   if (inicial && inicial !== "pt") mudaIdioma(inicial, false);
 })();
 </script>
+<script src="metricas.js" defer></script>
 </body>
 </html>
